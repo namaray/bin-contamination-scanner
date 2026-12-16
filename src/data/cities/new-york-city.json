@@ -1,0 +1,491 @@
+{
+ "id": "new-york-city",
+ "name": "New York City",
+ "authority": "NYC Department of Sanitation (DSNY)",
+ "sourceUrl": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+ "sourceKind": "html",
+ "fetchedAt": "2026-12-16",
+ "bins": [
+  {
+   "id": "metal-glass-plastic-cartons",
+   "name": "Metal, glass, plastic & cartons",
+   "color": "blue"
+  },
+  {
+   "id": "mixed-paper-cardboard",
+   "name": "Mixed paper & cardboard",
+   "color": "green"
+  }
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "item": "Empty, rinsed containers",
+   "verdict": "accepted",
+   "bin": "metal-glass-plastic-cartons",
+   "quote": "NOTE: Empty, rinsed containers are easier to process and less attractive to rodents and roaches",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R2",
+   "item": "All kinds of metal",
+   "verdict": "accepted",
+   "bin": "metal-glass-plastic-cartons",
+   "quote": "You can recycle all kinds of metal.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R3",
+   "item": "Aluminum foil and trays, metal caps and lids, metal coffee pods, aerosol and paint cans, wire hangers, pots and pans, and metal hardware",
+   "verdict": "conditional",
+   "bin": "metal-glass-plastic-cartons",
+   "condition": "Aerosol and paint cans must be empty.",
+   "quote": "This includes aluminum foil and trays, metal caps and lids, metal coffee pods, empty aerosol and paint cans, wire hangers, pots and pans, and metal hardware.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R4",
+   "item": "Mostly-metal furniture and small appliances",
+   "verdict": "conditional",
+   "bin": "metal-glass-plastic-cartons",
+   "condition": "Remove or cut cables, wires, and cords and put them in the trash.",
+   "quote": "Mostly-metal furniture and small appliances can be set out on your recycling day (remove/cut cables, wires and cords - put these in trash).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R5",
+   "item": "Glass bottles and jars",
+   "verdict": "accepted",
+   "bin": "metal-glass-plastic-cartons",
+   "quote": "You can recycle glass bottles and jars.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R6",
+   "item": "Drinking glasses, eyeglasses, glass furniture, mirrors, windows, and light bulbs",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "You CANNOT recycle drinking glasses, eyeglasses, glass furniture, mirrors, windows, or light bulbs.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R7",
+   "item": "Rigid plastics",
+   "verdict": "accepted",
+   "bin": "metal-glass-plastic-cartons",
+   "quote": "You can recycle most rigid plastics (items that are relatively inflexible and maintain their shape or form when bent).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R8",
+   "item": "Rigid plastic food and drink containers, caps and lids, cups and bowls, toys, consumer packaging, and acetate boxes",
+   "verdict": "conditional",
+   "bin": "metal-glass-plastic-cartons",
+   "condition": "Batteries must be removed from toys.",
+   "quote": "This includes food and drink containers, caps and lids, cups and bowls, toys (batteries removed), consumer packaging, and acetate boxes.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R9",
+   "item": "Mostly-plastic furniture and appliances",
+   "verdict": "conditional",
+   "bin": "metal-glass-plastic-cartons",
+   "condition": "Remove or cut cables, wires, and cords and put them in the trash.",
+   "quote": "Mostly-plastic furniture and appliances can be set out on your recycling day (remove/cut cables, wires and cords - put these in trash).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R10",
+   "item": "Beverage and liquid food cartons (milk and soup cartons, juice boxes) and removable plastic lining",
+   "verdict": "accepted",
+   "bin": "metal-glass-plastic-cartons",
+   "quote": "You can recycle beverage and liquid food cartons like milk and soup cartons and juice boxes.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R11",
+   "item": "Bowling balls and any sports balls",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Bowling balls and any sports balls",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R12",
+   "item": "Cassettes, CDs, VHS tapes, and film",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Cassettes, CDs, VHS tapes, and film",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R13",
+   "item": "Condiment packets",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Condiment packets",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R14",
+   "item": "Dishes, cups, and mugs (ceramics, glassware, pottery drinkingware/dishware)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Dishes, cups, and mugs (ceramics, glassware, pottery)",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R15",
+   "item": "Face masks and disposable gloves",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Face masks and disposable gloves",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R16",
+   "item": "Foam products (Styrofoam, packing peanuts)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Foam products (Styrofoam, packing peanuts)",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R17",
+   "item": "Ice cream tubs",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Ice cream tubs",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R18",
+   "item": "Markers and crayons",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Markers and crayons",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R19",
+   "item": "Plastic tubes and pouches (toothpaste tubes, fruit pouches)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Plastic tubes and pouches (toothpaste tubes, fruit pouches)",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R20",
+   "item": "Soft plastics (plastic bags, bubble wrap, plastic mailing envelopes, candy and snack wrappers)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Soft plastics (plastic bags, bubble wrap, plastic mailing envelopes, candy and snack wrappers)",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R21",
+   "item": "Tanglers (cables, wires, extension cords, string lights, garden hoses, window blinds)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Tanglers (cables, wires, extension cords, string lights, garden hoses, window blinds)",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R22",
+   "item": "Wooden furniture and any items made of wood",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Wooden furniture and any items made of wood",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R23",
+   "item": "Lithium-ion and other non-alkaline batteries",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Lithium-ion and other non-alkaline batteries",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R24",
+   "item": "Medical waste, sharps, and containers holding discarded sharps",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Medical waste, sharps, and containers holding discarded sharpes",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R25",
+   "item": "Anything labeled hazardous or flammable (cigarette and butane gas lighters, fuel tanks)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Anything labeled hazardous or flammable (cigarette and butane gas lighters, fuel tanks)",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R26",
+   "item": "Refrigerators and air conditioners",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Refrigerators and air conditioners",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R27",
+   "item": "Electronics and e-waste",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Electronics/e-waste",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page"
+  },
+  {
+   "id": "R28",
+   "item": "Mixed paper (container and bagging)",
+   "verdict": "conditional",
+   "bin": "mixed-paper-cardboard",
+   "condition": "Recycle together in a labeled bin with a secure lid or a clear plastic bag",
+   "quote": "You can recycle mixed paper together in a labeled bin with a secure lid or a clear plastic bag.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R29",
+   "item": "Corrugated cardboard",
+   "verdict": "conditional",
+   "bin": "mixed-paper-cardboard",
+   "condition": "Flatten and bundle (tie with twine) and set out next to bins or bags",
+   "quote": "Flatten and bundle corrugated cardboard (tie with twine) and set out next to bins or bags.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R30",
+   "item": "Cardboard boxes used as bins",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "DO NOT use cardboard boxes as bins.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R31",
+   "item": "Newspapers and magazines",
+   "verdict": "accepted",
+   "bin": "mixed-paper-cardboard",
+   "quote": "You can recycle newspapers and magazines, white and colored paper (staples are ok), envelopes, wrapping paper, paperback books, hardcover books (covers removed), and notebooks (metal or plastic binding removed).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R32",
+   "item": "White and colored paper (staples are ok)",
+   "verdict": "accepted",
+   "bin": "mixed-paper-cardboard",
+   "quote": "You can recycle newspapers and magazines, white and colored paper (staples are ok), envelopes, wrapping paper, paperback books, hardcover books (covers removed), and notebooks (metal or plastic binding removed).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R33",
+   "item": "Envelopes",
+   "verdict": "accepted",
+   "bin": "mixed-paper-cardboard",
+   "quote": "You can recycle newspapers and magazines, white and colored paper (staples are ok), envelopes, wrapping paper, paperback books, hardcover books (covers removed), and notebooks (metal or plastic binding removed).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R34",
+   "item": "Wrapping paper",
+   "verdict": "accepted",
+   "bin": "mixed-paper-cardboard",
+   "quote": "You can recycle newspapers and magazines, white and colored paper (staples are ok), envelopes, wrapping paper, paperback books, hardcover books (covers removed), and notebooks (metal or plastic binding removed).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R35",
+   "item": "Paperback books",
+   "verdict": "accepted",
+   "bin": "mixed-paper-cardboard",
+   "quote": "You can recycle newspapers and magazines, white and colored paper (staples are ok), envelopes, wrapping paper, paperback books, hardcover books (covers removed), and notebooks (metal or plastic binding removed).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R36",
+   "item": "Hardcover books (with covers removed)",
+   "verdict": "conditional",
+   "bin": "mixed-paper-cardboard",
+   "condition": "Covers must be removed",
+   "quote": "You can recycle newspapers and magazines, white and colored paper (staples are ok), envelopes, wrapping paper, paperback books, hardcover books (covers removed), and notebooks (metal or plastic binding removed).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R37",
+   "item": "Notebooks",
+   "verdict": "conditional",
+   "bin": "mixed-paper-cardboard",
+   "condition": "Metal or plastic binding must be removed",
+   "quote": "You can recycle newspapers and magazines, white and colored paper (staples are ok), envelopes, wrapping paper, paperback books, hardcover books (covers removed), and notebooks (metal or plastic binding removed).",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R38",
+   "item": "Shipping, shoe, and gift boxes",
+   "verdict": "accepted",
+   "bin": "mixed-paper-cardboard",
+   "quote": "You can recycle corrugated cardboard, shipping, shoe, and gift boxes, file folders, paper cups (empty and dry), and lightly-soiled pizza boxes.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R39",
+   "item": "File folders",
+   "verdict": "accepted",
+   "bin": "mixed-paper-cardboard",
+   "quote": "You can recycle corrugated cardboard, shipping, shoe, and gift boxes, file folders, paper cups (empty and dry), and lightly-soiled pizza boxes.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R40",
+   "item": "Paper cups",
+   "verdict": "conditional",
+   "bin": "mixed-paper-cardboard",
+   "condition": "Must be empty and dry",
+   "quote": "You can recycle corrugated cardboard, shipping, shoe, and gift boxes, file folders, paper cups (empty and dry), and lightly-soiled pizza boxes.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R41",
+   "item": "Pizza boxes",
+   "verdict": "conditional",
+   "bin": "mixed-paper-cardboard",
+   "condition": "Must be lightly-soiled only",
+   "quote": "You can recycle corrugated cardboard, shipping, shoe, and gift boxes, file folders, paper cups (empty and dry), and lightly-soiled pizza boxes.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R42",
+   "item": "Beverage and liquid food cartons (milk cartons and juice boxes)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "NOTE: DO NOT recycle beverage and liquid food cartons (like milk cartons and juice boxes) with paper.",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R43",
+   "item": "Diapers, feminine hygiene products, and wet wipes",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Diapers, feminine hygiene products, wet wipes",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R44",
+   "item": "Face masks and disposable gloves",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Face masks and disposable gloves",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R45",
+   "item": "Foam products (Styrofoam, packing peanuts)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Foam products (Styrofoam, packing peanuts)",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R46",
+   "item": "Hardcover books (intact)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Hardcover books",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R47",
+   "item": "Heavily soiled paper plates",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Heavily soiled paper plates",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R48",
+   "item": "Ice cream tubs",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Ice cream tubs",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R49",
+   "item": "Soft tissues, napkins, and paper towels",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Soft tissues, napkins, paper towels",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R50",
+   "item": "Wax paper, parchment paper, and candy wrappers",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Wax paper, parchment paper, candy wrappers",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  },
+  {
+   "id": "R51",
+   "item": "Wooden furniture and items made of wood",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Wooden furniture and any items made of wood",
+   "verified": true,
+   "source": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page"
+  }
+ ]
+}

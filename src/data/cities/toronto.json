@@ -1,0 +1,485 @@
+{
+ "id": "toronto",
+ "name": "Toronto",
+ "authority": "City of Toronto",
+ "sourceUrl": "https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/changes-to-recycling-program/?WT.rd_id=%2Fservices-payments%2Frecycling-organics-garbage%2Fhouses%2Fwhat-goes-in-my-blue-bin",
+ "sourceKind": "html",
+ "fetchedAt": "2026-12-16",
+ "bins": [
+  {
+   "id": "blue-bin",
+   "name": "Blue Bin",
+   "color": "blue"
+  }
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "item": "Glass bottles and jars",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Remove lids.",
+   "quote": "Bottles, jars (lids off)",
+   "verified": true
+  },
+  {
+   "id": "R2",
+   "item": "Plastic food jars and tubs",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Leave lids on; empty and rinse.",
+   "quote": "Food jars, tubs (lids on)",
+   "verified": true
+  },
+  {
+   "id": "R3",
+   "item": "Clear plastic food containers and clamshells",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Clear food containers/clamshells (e.g. from berries, vegetables, mixed greens)",
+   "verified": true
+  },
+  {
+   "id": "R4",
+   "item": "Disposable plastic cups",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Disposable plastic cups",
+   "verified": true
+  },
+  {
+   "id": "R5",
+   "item": "Plastic beverage bottles",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Leave lids on; empty and rinse.",
+   "quote": "Beverage bottles (lids on)",
+   "verified": true
+  },
+  {
+   "id": "R6",
+   "item": "Plastic salad dressing bottles",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Salad dressing bottles",
+   "verified": true
+  },
+  {
+   "id": "R7",
+   "item": "Plastic detergent, soap, and shampoo bottles",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Leave lids, sprayers, or pumps on.",
+   "quote": "Detergent, soap, shampoo bottles (lids/sprayers/pumps on)",
+   "verified": true
+  },
+  {
+   "id": "R8",
+   "item": "Clear CD/DVD cases",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Must be empty.",
+   "quote": "Clear CD/DVD cases (empty)",
+   "verified": true
+  },
+  {
+   "id": "R9",
+   "item": "Compostable or biodegradable plastic items (bags, containers, cutlery)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Any items that are labelled or marketed as compostable or biodegradable, including bags, containers, cutlery",
+   "verified": true
+  },
+  {
+   "id": "R10",
+   "item": "Plastic grocery and retail shopping bags",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Grocery/retail shopping bags",
+   "verified": true
+  },
+  {
+   "id": "R11",
+   "item": "Plastic produce and bulk food bags",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Produce/bulk food bags",
+   "verified": true
+  },
+  {
+   "id": "R12",
+   "item": "Bread bags",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Bread bags",
+   "verified": true
+  },
+  {
+   "id": "R13",
+   "item": "Milk bags",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Outer bag accepted; inner pouches must be rinsed.",
+   "quote": "Milk bags (outer bag, rinsed inner pouches)",
+   "verified": true
+  },
+  {
+   "id": "R14",
+   "item": "Sandwich bags (including resealable)",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Sandwich bags (including resealable)",
+   "verified": true
+  },
+  {
+   "id": "R15",
+   "item": "Frozen fruit/vegetable bags and stand-up pouches",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Frozen fruit/vegetable bags (including stand-up pouches)",
+   "verified": true
+  },
+  {
+   "id": "R16",
+   "item": "Plastic over-wrap (from toilet paper, napkins, paper towels, water/soft drink cases)",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Over-wrap (from toilet paper, napkins, paper towels, water/soft drink cases)",
+   "verified": true
+  },
+  {
+   "id": "R17",
+   "item": "Newspaper, flyer, and magazine plastic bags",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Separate paper from bag and recycle separately.",
+   "quote": "Newspaper/flyer/magazine bags (separate paper from bag, recycle separately)",
+   "verified": true
+  },
+  {
+   "id": "R18",
+   "item": "Garden soil, manure, compost, and road salt bags",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Remove product before recycling.",
+   "quote": "Garden soil/manure/compost/road salt bags",
+   "verified": true
+  },
+  {
+   "id": "R19",
+   "item": "Aluminum/steel food and beverage cans (non-alcoholic)",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Aluminum/steel food and beverage cans (non-alcoholic)",
+   "verified": true
+  },
+  {
+   "id": "R20",
+   "item": "Aluminum foil, trays, burner liners, pie plates, and roasting pans",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Must be free from food residue.",
+   "quote": "Aluminum foil, trays, burner liners, pie plates, roasting pans (free from food residue)",
+   "verified": true
+  },
+  {
+   "id": "R21",
+   "item": "Aerosol cans",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Must be empty with lids on.",
+   "quote": "Aerosol cans (empty; lids on)",
+   "verified": true
+  },
+  {
+   "id": "R23",
+   "item": "Advertising mail, fine paper, and envelopes",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Advertising mail, fine paper, envelopes",
+   "verified": true
+  },
+  {
+   "id": "R24",
+   "item": "Newspapers, flyers, directories, magazines, and catalogues",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Remove plastic over-wrap and recycle separately.",
+   "quote": "Newspapers, flyers, directories, magazines, catalogues (remove over-wrap, recycle separately)",
+   "verified": true
+  },
+  {
+   "id": "R25",
+   "item": "Gift wrap, tissue paper, and cards",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "No ribbons or bows.",
+   "quote": "Gift wrap, tissue paper, cards (no ribbons or bows)",
+   "verified": true
+  },
+  {
+   "id": "R26",
+   "item": "Shredded paper",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Put in a clear plastic bag and tie closed.",
+   "quote": "Shredded paper (put in clear plastic bag, tie closed)",
+   "verified": true
+  },
+  {
+   "id": "R27",
+   "item": "Small paper pieces (size of a business card or smaller)",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Put in an envelope or add to a clear bag of shredded paper.",
+   "quote": "Put pieces of paper the size of a business card or smaller in an envelope or add to clear bag of shredded paper.",
+   "verified": true
+  },
+  {
+   "id": "R28",
+   "item": "Cartons and boxes (juice, milk, soup)",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Cartons and boxes (from juice, milk, soup)",
+   "verified": true
+  },
+  {
+   "id": "R29",
+   "item": "Spiral wound cans (chips, nuts, frozen juice)",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Spiral wound cans (from chips, nuts, frozen juice)",
+   "verified": true
+  },
+  {
+   "id": "R30",
+   "item": "Paper-based and plastic-lined hot and cold beverage cups",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Paper-based and plastic-lined hot and cold beverage cups",
+   "verified": true
+  },
+  {
+   "id": "R31",
+   "item": "Boxboard (cereal, tissue, detergent, shoe boxes)",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Must be flattened.",
+   "quote": "Boxboard (from cereal, tissue, detergent, shoe; flattened)",
+   "verified": true
+  },
+  {
+   "id": "R32",
+   "item": "Corrugated cardboard and pizza boxes",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Flatten cardboard; pizza boxes must be empty; remove over-wrap from water/soft drink cases and recycle separately.",
+   "quote": "Corrugated cardboard (flattened; pizza boxes must be empty; remove over-wrap from water/soft drink cases, recycle separately)",
+   "verified": true
+  },
+  {
+   "id": "R33",
+   "item": "Cardboard rolls (toilet paper, paper towel, wrapping paper)",
+   "verdict": "accepted",
+   "bin": "blue-bin",
+   "quote": "Rolls (from toilet paper, paper towel, wrapping paper)",
+   "verified": true
+  },
+  {
+   "id": "R34",
+   "item": "Foam polystyrene food and protective packaging (plates, cups, egg cartons, takeout containers, meat/fish trays)",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Food/drink packaging must be empty and rinsed; absorbent pads go in garbage; pieces must be at least 10 cm x 10 cm.",
+   "quote": "Foam food and protective packaging (plates, cups, egg cartons, takeout containers, meat/fish trays; absorbent pads are garbage)",
+   "verified": true
+  },
+  {
+   "id": "R35",
+   "item": "Foam pieces smaller than 10 cm x 10 cm",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Put foam pieces smaller than 10 cm (4″) x 10 cm (4″) in the garbage.",
+   "verified": true
+  },
+  {
+   "id": "R36",
+   "item": "Bagged recyclables",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Put items in loose and not bagged; use a clear plastic bag only if necessary.",
+   "quote": "Put items in loose and not bagged.",
+   "verified": true
+  },
+  {
+   "id": "R37",
+   "item": "Food containers (emptying and rinsing)",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Empty and rinse food containers before placing in the Blue Bin.",
+   "quote": "Please empty and rinse food containers before tossing them in your Blue Bin.",
+   "verified": true
+  },
+  {
+   "id": "R38",
+   "item": "Container lids and caps (including sprayers and pumps)",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Place lid/cap on containers (except glass bottles and jars, which require lids off).",
+   "quote": "Place lid/cap on (including sprayers and pumps).",
+   "verified": true
+  },
+  {
+   "id": "R39",
+   "item": "Needles and syringes",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Needles and syringes are Household Hazardous Waste .",
+   "verified": true
+  },
+  {
+   "id": "R40",
+   "item": "Disposable masks, gloves, gowns, and pads",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Disposable masks, gloves, gowns, pads",
+   "verified": true
+  },
+  {
+   "id": "R41",
+   "item": "Household hazardous waste (propane/helium tanks, batteries, CFL bulbs, pesticides, paint cans)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Household hazardous waste items such as propane/helium tanks, batteries, compact fluorescent light bulbs, pesticides, paint cans, etc. must never be put in recycling or garbage.",
+   "verified": true
+  },
+  {
+   "id": "R42",
+   "item": "Clothes hangers (plastic and metal)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Clothes hangers",
+   "verified": true
+  },
+  {
+   "id": "R45",
+   "item": "Cassettes, CDs, and DVDs",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Cassettes, CDs, DVDs",
+   "verified": true
+  },
+  {
+   "id": "R46",
+   "item": "Drinking glasses, dishes, cups, and crystal",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Drinking glasses, dishes, cups, crystal",
+   "verified": true
+  },
+  {
+   "id": "R47",
+   "item": "Ceramics and pottery",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Ceramics, pottery",
+   "verified": true
+  },
+  {
+   "id": "R48",
+   "item": "Window glass",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Window glass",
+   "verified": true
+  },
+  {
+   "id": "R49",
+   "item": "Light bulbs",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Light bulbs",
+   "verified": true
+  },
+  {
+   "id": "R51",
+   "item": "Pots and pans (glass and metal)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Pots, pans",
+   "verified": true
+  },
+  {
+   "id": "R52",
+   "item": "Tools, scrap metal, and auto parts",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Tools, scrap metal, auto parts",
+   "verified": true
+  },
+  {
+   "id": "R53",
+   "item": "Small appliances (kettles, toasters, hair dryers)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Small appliances (e.g. kettles, toasters, hair dryer)",
+   "verified": true
+  },
+  {
+   "id": "R54",
+   "item": "Electronics",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Electronics",
+   "verified": true
+  },
+  {
+   "id": "R55",
+   "item": "Old clothes, shoes, blankets, and curtains",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Old clothes, shoes, blankets, and curtains don’t belong in the Blue Bin.",
+   "verified": true
+  },
+  {
+   "id": "R56",
+   "item": "Tissues, napkins, and paper towels",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Tissues, napkins, paper towels",
+   "verified": true
+  },
+  {
+   "id": "R57",
+   "item": "Cables, hoses, and ropes",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Cables, hoses, ropes",
+   "verified": true
+  },
+  {
+   "id": "R58",
+   "item": "Wood (fruit crates, chopsticks)",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Wood (fruit crates, chopsticks)",
+   "verified": true
+  },
+  {
+   "id": "R59",
+   "item": "Renovation waste",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Renovation waste (must be taken to a Drop-Off Depot)",
+   "verified": true
+  },
+  {
+   "id": "R60",
+   "item": "Food scraps and organic waste",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Food scraps like apple cores, eggshells or expired leftovers belong in your Green Bin .",
+   "verified": true
+  }
+ ]
+}

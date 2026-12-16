@@ -1,17 +1,21 @@
 {
-  "name": "binscan",
+  "name": "bin-contamination-scanner",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "samples": "node scripts/build-samples.mjs",
+    "eval": "node scripts/eval.mjs"
   },
   "dependencies": {
     "next": "16.5.2",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "unpdf": "^0.12.2"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

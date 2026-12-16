@@ -1,0 +1,355 @@
+[
+ {
+  "id": "co-mingled-bin",
+  "title": "Office co-mingled bin",
+  "image": "/samples/co-mingled-bin.jpg",
+  "credit": "quellatizia",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Example_of_contaminated_recycling_bin.jpg",
+  "model": "gemini-3.5-flash",
+  "items": [
+   {
+    "id": "i1",
+    "label": "clear plastic bag with trash inside",
+    "material": "plastic_film",
+    "conditions": [
+     "mixed_materials"
+    ],
+    "box": [
+     218,
+     230,
+     421,
+     563
+    ]
+   },
+   {
+    "id": "i2",
+    "label": "paper coffee cup with lid",
+    "material": "composite",
+    "conditions": [
+     "lid_attached"
+    ],
+    "box": [
+     398,
+     387,
+     513,
+     567
+    ]
+   },
+   {
+    "id": "i3",
+    "label": "orange peels",
+    "material": "food",
+    "conditions": [
+     "food_residue"
+    ],
+    "box": [
+     323,
+     490,
+     469,
+     711
+    ]
+   }
+  ],
+  "verdicts": {
+   "san-francisco": [
+    {
+     "itemId": "i1",
+     "status": "fix",
+     "action": "Take recyclables out of the bag.",
+     "destination": "Blue bin",
+     "reason": "Recyclable materials must be loose.",
+     "ruleIds": [
+      "R29"
+     ]
+    },
+    {
+     "itemId": "i2",
+     "status": "fix",
+     "action": "Remove the lid from the cup.",
+     "destination": "Blue bin",
+     "reason": "Paper cups are accepted when empty and clean.",
+     "ruleIds": [
+      "R1",
+      "R2"
+     ]
+    },
+    {
+     "itemId": "i3",
+     "status": "contaminant",
+     "action": "Put the orange peels in the green bin.",
+     "destination": "Green bin",
+     "reason": "Food scraps go in the compost, not the recycling.",
+     "ruleIds": [
+      "R16"
+     ]
+    }
+   ],
+   "new-york-city": [
+    {
+     "itemId": "i1",
+     "status": "contaminant",
+     "action": "Throw this clear plastic bag with trash into the trash.",
+     "destination": "Trash",
+     "reason": "Soft plastics and general trash do not belong in the recycling bin.",
+     "ruleIds": [
+      "R20"
+     ]
+    },
+    {
+     "itemId": "i2",
+     "status": "fix",
+     "action": "Remove the lid and ensure the cup is empty and dry.",
+     "destination": "Mixed paper & cardboard",
+     "reason": "Paper cups must be empty and dry to be recycled.",
+     "ruleIds": [
+      "R40"
+     ]
+    },
+    {
+     "itemId": "i3",
+     "status": "unclear",
+     "action": "Throw the orange peels into the compost or trash.",
+     "destination": "Trash",
+     "reason": "Food waste is not accepted in the recycling bin.",
+     "ruleIds": []
+    }
+   ],
+   "toronto": [
+    {
+     "itemId": "i1",
+     "status": "contaminant",
+     "action": "Put the trash bag in the garbage.",
+     "destination": "Garbage",
+     "reason": "Recyclables should not be bagged inside general trash.",
+     "ruleIds": [
+      "R36"
+     ]
+    },
+    {
+     "itemId": "i2",
+     "status": "ok",
+     "action": "Toss it in the blue bin.",
+     "destination": "Blue Bin",
+     "reason": "Paper-based and plastic-lined hot and cold beverage cups are accepted.",
+     "ruleIds": [
+      "R30",
+      "R38"
+     ]
+    },
+    {
+     "itemId": "i3",
+     "status": "contaminant",
+     "action": "Put food scraps in your Green Bin.",
+     "destination": "Green Bin",
+     "reason": "Food scraps and organic waste belong in the Green Bin.",
+     "ruleIds": [
+      "R60"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "tagged-bin",
+  "title": "Kerbside bin, tagged by the council",
+  "image": "/samples/tagged-bin.jpg",
+  "credit": "Alan Stanton",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Contaminated%22_Recycling_bin.jpg",
+  "model": "gemini-3.5-flash",
+  "items": [
+   {
+    "id": "i1",
+    "label": "plastic toilet cleaner bottle",
+    "material": "rigid_plastic",
+    "conditions": [
+     "cap_on"
+    ],
+    "box": [
+     373,
+     810,
+     483,
+     891
+    ]
+   },
+   {
+    "id": "i2",
+    "label": "white plastic bottle",
+    "material": "rigid_plastic",
+    "conditions": [
+     "cap_on"
+    ],
+    "box": [
+     448,
+     813,
+     563,
+     882
+    ]
+   },
+   {
+    "id": "i3",
+    "label": "glass sauce jar",
+    "material": "glass",
+    "conditions": [
+     "food_residue"
+    ],
+    "box": [
+     473,
+     755,
+     604,
+     836
+    ]
+   },
+   {
+    "id": "i4",
+    "label": "printed plastic bag",
+    "material": "plastic_film",
+    "conditions": [
+     "clean"
+    ],
+    "box": [
+     506,
+     614,
+     672,
+     765
+    ]
+   }
+  ],
+  "verdicts": {
+   "san-francisco": [
+    {
+     "itemId": "i1",
+     "status": "ok",
+     "action": "Place bottle in the blue bin.",
+     "destination": "Blue bin",
+     "reason": "Plastic bottles and jugs are accepted in the blue bin.",
+     "ruleIds": [
+      "R1",
+      "R7",
+      "R29"
+     ]
+    },
+    {
+     "itemId": "i2",
+     "status": "ok",
+     "action": "Place bottle in the blue bin.",
+     "destination": "Blue bin",
+     "reason": "Plastic bottles and jugs are accepted in the blue bin.",
+     "ruleIds": [
+      "R1",
+      "R7",
+      "R29"
+     ]
+    },
+    {
+     "itemId": "i3",
+     "status": "fix",
+     "action": "Rinse out the food residue before recycling.",
+     "destination": "Blue bin",
+     "reason": "Glass jars must be clean and empty to be recycled.",
+     "ruleIds": [
+      "R1",
+      "R6"
+     ]
+    },
+    {
+     "itemId": "i4",
+     "status": "unclear",
+     "action": "Check local guidelines for plastic bags.",
+     "destination": "Unclear",
+     "reason": "The rules do not mention plastic film or bags.",
+     "ruleIds": []
+    }
+   ],
+   "new-york-city": [
+    {
+     "itemId": "i1",
+     "status": "ok",
+     "action": "Drop the bottle into the recycling bin.",
+     "destination": "Metal, glass, plastic & cartons",
+     "reason": "Rigid plastic bottles are accepted.",
+     "ruleIds": [
+      "R7"
+     ]
+    },
+    {
+     "itemId": "i2",
+     "status": "ok",
+     "action": "Drop the bottle into the recycling bin.",
+     "destination": "Metal, glass, plastic & cartons",
+     "reason": "Rigid plastic bottles are accepted.",
+     "ruleIds": [
+      "R7"
+     ]
+    },
+    {
+     "itemId": "i3",
+     "status": "fix",
+     "action": "Rinse the jar before recycling.",
+     "destination": "Metal, glass, plastic & cartons",
+     "reason": "Glass jars must be rinsed.",
+     "ruleIds": [
+      "R1",
+      "R5"
+     ]
+    },
+    {
+     "itemId": "i4",
+     "status": "contaminant",
+     "action": "Throw the plastic bag in the trash.",
+     "destination": "Trash",
+     "reason": "Soft plastics are not accepted.",
+     "ruleIds": [
+      "R20"
+     ]
+    }
+   ],
+   "toronto": [
+    {
+     "itemId": "i1",
+     "status": "ok",
+     "action": "Toss bottle into the blue bin.",
+     "destination": "Blue Bin",
+     "reason": "Detergent, soap, and shampoo bottles are accepted with lids on.",
+     "ruleIds": [
+      "R7",
+      "R38"
+     ]
+    },
+    {
+     "itemId": "i2",
+     "status": "ok",
+     "action": "Toss bottle into the blue bin.",
+     "destination": "Blue Bin",
+     "reason": "Detergent, soap, and shampoo bottles are accepted with lids on.",
+     "ruleIds": [
+      "R7",
+      "R38"
+     ]
+    },
+    {
+     "itemId": "i3",
+     "status": "fix",
+     "action": "Remove the lid and rinse out food residue.",
+     "destination": "Blue Bin",
+     "reason": "Glass jars need to have lids removed and food containers must be emptied and rinsed.",
+     "ruleIds": [
+      "R1",
+      "R37"
+     ]
+    },
+    {
+     "itemId": "i4",
+     "status": "ok",
+     "action": "Toss bag into the blue bin.",
+     "destination": "Blue Bin",
+     "reason": "Retail shopping and plastic bags are accepted in the blue bin.",
+     "ruleIds": [
+      "R10"
+     ]
+    }
+   ]
+  }
+ }
+]

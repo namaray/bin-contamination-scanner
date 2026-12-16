@@ -1,0 +1,63 @@
+{
+ "image": "tagged-bin.jpg",
+ "reviewed": true,
+ "items": [
+  {
+   "label": "plastic toilet cleaner bottle",
+   "box": [
+    373,
+    810,
+    483,
+    891
+   ],
+   "expected": {
+    "san-francisco": "ok",
+    "new-york-city": "ok",
+    "toronto": "ok"
+   }
+  },
+  {
+   "label": "white plastic bottle",
+   "box": [
+    448,
+    813,
+    563,
+    882
+   ],
+   "expected": {
+    "san-francisco": "ok",
+    "new-york-city": "ok",
+    "toronto": "ok"
+   }
+  },
+  {
+   "label": "glass sauce jar",
+   "box": [
+    473,
+    755,
+    604,
+    836
+   ],
+   "expected": {
+    "san-francisco": "fix",
+    "new-york-city": "fix",
+    "toronto": "fix"
+   }
+  },
+  {
+   "label": "printed plastic bag",
+   "box": [
+    506,
+    614,
+    672,
+    765
+   ],
+   "expected": {
+    "new-york-city": "contaminant",
+    "toronto": "fix",
+    "san-francisco": "contaminant"
+   }
+  }
+ ],
+ "labeledBy": "Claude (needs human check)"
+}

@@ -1,0 +1,167 @@
+{
+ "ranAt": "2026-12-16T22:45:20.031Z",
+ "partial": false,
+ "cities": [
+  "san-francisco",
+  "new-york-city",
+  "toronto"
+ ],
+ "detection": {
+  "labeled": 7,
+  "predicted": 7,
+  "matched": 7
+ },
+ "binspector": {
+  "n": 21,
+  "correct": 16,
+  "flagged": 11,
+  "flaggedRight": 10,
+  "problems": 13,
+  "problemsCaught": 10,
+  "contaminants": 8,
+  "contaminantsCaught": 5,
+  "unclear": 2,
+  "disagreeN": 6,
+  "disagreeCorrect": 3
+ },
+ "baseline": {
+  "n": 21,
+  "correct": 12,
+  "flagged": 21,
+  "flaggedRight": 13,
+  "problems": 13,
+  "problemsCaught": 13,
+  "contaminants": 8,
+  "contaminantsCaught": 8,
+  "unclear": 0,
+  "disagreeN": 6,
+  "disagreeCorrect": 3
+ },
+ "endToEnd": {
+  "problems": 13,
+  "caught": 10
+ },
+ "contaminationRateMae": {
+  "binspector": 15.277777777777777,
+  "baseline": 4.166666666666667
+ },
+ "photos": [
+  {
+   "image": "co-mingled-bin.jpg",
+   "labeled": [
+    {
+     "label": "clear plastic bag with trash inside",
+     "expected": {
+      "san-francisco": "contaminant",
+      "new-york-city": "contaminant",
+      "toronto": "contaminant"
+     },
+     "detectedAs": "clear plastic bag with trash inside",
+     "binspector": {
+      "san-francisco": "fix",
+      "new-york-city": "contaminant",
+      "toronto": "contaminant"
+     },
+     "baseline": "contaminant"
+    },
+    {
+     "label": "paper coffee cup with lid",
+     "expected": {
+      "san-francisco": "ok",
+      "new-york-city": "fix",
+      "toronto": "ok"
+     },
+     "detectedAs": "paper coffee cup with lid",
+     "binspector": {
+      "san-francisco": "fix",
+      "new-york-city": "fix",
+      "toronto": "ok"
+     },
+     "baseline": "fix"
+    },
+    {
+     "label": "orange peels",
+     "expected": {
+      "san-francisco": "contaminant",
+      "toronto": "contaminant",
+      "new-york-city": "contaminant"
+     },
+     "detectedAs": "orange peels",
+     "binspector": {
+      "san-francisco": "contaminant",
+      "new-york-city": "unclear",
+      "toronto": "contaminant"
+     },
+     "baseline": "contaminant"
+    }
+   ],
+   "extraDetections": []
+  },
+  {
+   "image": "tagged-bin.jpg",
+   "labeled": [
+    {
+     "label": "plastic toilet cleaner bottle",
+     "expected": {
+      "san-francisco": "ok",
+      "new-york-city": "ok",
+      "toronto": "ok"
+     },
+     "detectedAs": "plastic toilet cleaner bottle",
+     "binspector": {
+      "san-francisco": "ok",
+      "new-york-city": "ok",
+      "toronto": "ok"
+     },
+     "baseline": "fix"
+    },
+    {
+     "label": "white plastic bottle",
+     "expected": {
+      "san-francisco": "ok",
+      "new-york-city": "ok",
+      "toronto": "ok"
+     },
+     "detectedAs": "white plastic bottle",
+     "binspector": {
+      "san-francisco": "ok",
+      "new-york-city": "ok",
+      "toronto": "ok"
+     },
+     "baseline": "fix"
+    },
+    {
+     "label": "glass sauce jar",
+     "expected": {
+      "san-francisco": "fix",
+      "new-york-city": "fix",
+      "toronto": "fix"
+     },
+     "detectedAs": "glass sauce jar",
+     "binspector": {
+      "san-francisco": "fix",
+      "new-york-city": "fix",
+      "toronto": "fix"
+     },
+     "baseline": "fix"
+    },
+    {
+     "label": "printed plastic bag",
+     "expected": {
+      "new-york-city": "contaminant",
+      "toronto": "fix",
+      "san-francisco": "contaminant"
+     },
+     "detectedAs": "printed plastic bag",
+     "binspector": {
+      "san-francisco": "unclear",
+      "new-york-city": "contaminant",
+      "toronto": "ok"
+     },
+     "baseline": "contaminant"
+    }
+   ],
+   "extraDetections": []
+  }
+ ]
+}

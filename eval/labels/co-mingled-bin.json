@@ -1,0 +1,49 @@
+{
+ "image": "co-mingled-bin.jpg",
+ "reviewed": true,
+ "items": [
+  {
+   "label": "clear plastic bag with trash inside",
+   "box": [
+    218,
+    230,
+    421,
+    563
+   ],
+   "expected": {
+    "san-francisco": "contaminant",
+    "new-york-city": "contaminant",
+    "toronto": "contaminant"
+   }
+  },
+  {
+   "label": "paper coffee cup with lid",
+   "box": [
+    398,
+    387,
+    513,
+    567
+   ],
+   "expected": {
+    "san-francisco": "ok",
+    "new-york-city": "fix",
+    "toronto": "ok"
+   }
+  },
+  {
+   "label": "orange peels",
+   "box": [
+    323,
+    490,
+    469,
+    711
+   ],
+   "expected": {
+    "san-francisco": "contaminant",
+    "toronto": "contaminant",
+    "new-york-city": "contaminant"
+   }
+  }
+ ],
+ "labeledBy": "Claude (needs human check)"
+}

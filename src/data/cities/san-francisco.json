@@ -1,0 +1,280 @@
+{
+ "id": "san-francisco",
+ "name": "San Francisco",
+ "authority": "Recology San Francisco",
+ "sourceUrl": "https://www.recology.com/wp-content/uploads/2024/02/english-Tri-fold-2024.pdf",
+ "sourceKind": "pdf",
+ "fetchedAt": "2026-12-16",
+ "bins": [
+  {
+   "id": "blue-bin",
+   "name": "Blue bin (Recycle)",
+   "color": "blue"
+  },
+  {
+   "id": "green-bin",
+   "name": "Green bin (Compost)",
+   "color": "green"
+  },
+  {
+   "id": "black-bin",
+   "name": "Black bin (Landfill)",
+   "color": "black"
+  }
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "item": "Recyclable items (preparation)",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Please put these clean, dry, and empty items in your blue bin:",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R2",
+   "item": "Paper cups and coffee cups",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Paper cups, like coffee cups",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R3",
+   "item": "Paper and cardboard",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Paper and cardboard",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R4",
+   "item": "Milk cartons",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Milk cartons",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R5",
+   "item": "Juice boxes",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Juice boxes",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R6",
+   "item": "Glass bottles and jars",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Glass bottles and jars",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R7",
+   "item": "Plastic bottles and jugs",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Plastic bottles and jugs",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R8",
+   "item": "Tin and aluminum cans",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Clean, dry, and empty",
+   "quote": "Tin and aluminum cans",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R9",
+   "item": "Aluminum foil",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Balled, clean, dry, and empty",
+   "quote": "Balled aluminum foil",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R11",
+   "item": "Toothpaste tubes",
+   "verdict": "not_accepted",
+   "bin": "black-bin",
+   "quote": "Toothpaste tubes",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R12",
+   "item": "Potato chip bags and candy bar wrappers",
+   "verdict": "not_accepted",
+   "bin": "black-bin",
+   "quote": "Potato chip bags, candy bar wrappers",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R13",
+   "item": "Menstrual products",
+   "verdict": "not_accepted",
+   "bin": "black-bin",
+   "quote": "Menstrual products",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R14",
+   "item": "Pet poop and pet litter",
+   "verdict": "not_accepted",
+   "bin": "black-bin",
+   "quote": "Pet poop, pet litter",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R15",
+   "item": "Condiment packets",
+   "verdict": "not_accepted",
+   "bin": "black-bin",
+   "quote": "Condiment packets",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R16",
+   "item": "Food scraps",
+   "verdict": "not_accepted",
+   "bin": "green-bin",
+   "quote": "Food scraps",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R17",
+   "item": "Paper to-go containers",
+   "verdict": "not_accepted",
+   "bin": "green-bin",
+   "quote": "Paper to-go containers",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R18",
+   "item": "Dirty paper",
+   "verdict": "not_accepted",
+   "bin": "green-bin",
+   "quote": "Dirty paper",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R19",
+   "item": "Products marked compostable",
+   "verdict": "not_accepted",
+   "bin": "green-bin",
+   "quote": "Products marked “compostable”",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R20",
+   "item": "Yard trimmings",
+   "verdict": "not_accepted",
+   "bin": "green-bin",
+   "quote": "Yard trimmings",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R21",
+   "item": "Batteries",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Batteries",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R23",
+   "item": "Medicine",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Medicine",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R24",
+   "item": "Electronics",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Electronics",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R25",
+   "item": "Household chemicals",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Household chemicals",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R26",
+   "item": "Fluorescent light bulbs",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Fluorescent light bulbs",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R27",
+   "item": "Bulky items",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Bulky items",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R28",
+   "item": "Used motor oil",
+   "verdict": "not_accepted",
+   "bin": "",
+   "quote": "Used motor oil",
+   "page": 2,
+   "verified": true
+  },
+  {
+   "id": "R29",
+   "item": "Recyclable materials",
+   "verdict": "conditional",
+   "bin": "blue-bin",
+   "condition": "Should be loose and remain empty, clean, and dry when placed in the bin.",
+   "quote": "Recyclable materials should be loose and remain empty, clean, and dry when placed in the bin to avoid contaminating other materials.",
+   "verified": true,
+   "source": "https://www.recology.com/better-at-the-bin/"
+  }
+ ]
+}
