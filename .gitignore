@@ -50,3 +50,6 @@ node_modules/
 # TACO benchmark: photos and raw annotations are downloaded, not committed
 eval/benchmark/taco/images/
 eval/benchmark/taco/annotations.json
+
+# design mockups (local only)
+public/_mockup/

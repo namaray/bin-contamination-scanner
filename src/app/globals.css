@@ -1,31 +1,186 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f5f0;
-  --foreground: #16201b;
-  --ink-muted: #5b6660;
-  --line: #dedbd0;
-  --brand: #0f3d2e;
-  --st-contaminant: #d1342f;
-  --st-fix: #d98a00;
-  --st-ok: #1f8a5b;
-  --st-unclear: #8a918d;
+  --green: #4fbf3f;
+  --green-deep: #2f8f2a;
+  --green-cloud: #66cc55;
+  --lime: #d6ec8a;
+  --mint: #f0f8ec;
+  --mustard: #e5a812;
+  --mustard-soft: #fdf2d2;
+  --navy: #0e3a5b;
+  --navy-2: #3d5670;
+  --navy-3: #6c8095;
+  --line: #e1e9de;
+  --page: #ffffff;
+  --st-contaminant: #e0402c;
+  --st-contaminant-soft: #fdebe8;
+  --st-contaminant-ink: #b4271a;
+  --st-fix: #e5a812;
+  --st-fix-ink: #8a5d00;
+  --st-ok: #2f9a3a;
+  --st-ok-soft: #e5f5e2;
+  --st-unclear: #7b8794;
+  --st-unclear-soft: #eef0f3;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-muted: var(--ink-muted);
+  --color-background: var(--page);
+  --color-foreground: var(--navy);
+  --color-muted: var(--navy-3);
   --color-line: var(--line);
-  --color-brand: var(--brand);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand: var(--green-deep);
+  --color-navy: var(--navy);
+  --color-mint: var(--mint);
+  --font-sans: var(--font-rubik);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  background: var(--page);
+  color: var(--navy);
+  font-family: var(--font-rubik), system-ui, sans-serif;
+}
+
+/* ---------- Green band with a wave edge ---------- */
+.bs-band {
+  position: relative;
+  background: var(--green);
+  color: #fff;
+  padding: 20px 0 88px;
+  overflow: hidden;
+}
+.bs-band.short {
+  padding-bottom: 72px;
+}
+.bs-band .bs-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 72px;
+  display: block;
+}
+.bs-cloud {
+  position: absolute;
+  fill: var(--green-cloud);
+  pointer-events: none;
+}
+.bs-wrap {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Buttons and chips ---------- */
+.bs-btn {
+  font: 600 16px/1 var(--font-rubik);
+  color: var(--navy);
+  background: #fff;
+  border: 2px solid var(--line);
+  padding: 13px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+.bs-btn:hover {
+  border-color: #c5d3c0;
+}
+.bs-btn-ghost {
+  color: #fff;
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.85);
+}
+.bs-btn-ghost:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+.bs-btn-primary {
+  font: 700 16px/1 var(--font-rubik);
+  color: var(--navy);
+  background: var(--mustard);
+  border: 0;
+  padding: 15px 26px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+.bs-btn-primary:hover {
+  filter: brightness(1.06);
+}
+.bs-btn:disabled,
+.bs-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.bs-city {
+  font: 600 15px/1 var(--font-rubik);
+  color: var(--navy);
+  background: #fff;
+  border: 0;
+  padding: 11px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.bs-city[aria-pressed="true"] {
+  background: var(--navy);
+  color: #fff;
+}
+.bs-city-add {
+  font: 600 15px/1 var(--font-rubik);
+  color: #fff;
+  background: transparent;
+  border: 2px dashed rgba(255, 255, 255, 0.75);
+  padding: 9px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.bs-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+/* ---------- Scan corners ---------- */
+.bs-corner {
+  position: absolute;
+  border: 0 solid var(--green);
+  pointer-events: none;
+}
+.bs-corner.tl {
+  border-top-width: 5px;
+  border-left-width: 5px;
+}
+.bs-corner.tr {
+  border-top-width: 5px;
+  border-right-width: 5px;
+}
+.bs-corner.bl {
+  border-bottom-width: 5px;
+  border-left-width: 5px;
+}
+.bs-corner.br {
+  border-bottom-width: 5px;
+  border-right-width: 5px;
+}
+
+/* ---------- Status tags ---------- */
+.bs-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 700 12px/1 var(--font-rubik);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.bs-tag i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
 }
 
 @keyframes box-in {
