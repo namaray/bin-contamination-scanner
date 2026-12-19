@@ -3,21 +3,21 @@ import type { Box, CityRules } from "@/lib/types";
 export function Logo({ size = 46 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 96 96" aria-hidden="true">
-      <rect width="96" height="96" rx="22" fill="#0e3a5b" />
-      <g transform="translate(6 6) scale(3.5)" fill="none" stroke="#d6ec8a" strokeWidth="1.71" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M3 7V5a2 2 0 0 1 2-2h2" />
-        <path d="M17 3h2a2 2 0 0 1 2 2v2" />
-        <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
-        <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      <rect x="2" y="2" width="92" height="92" rx="23" fill="#4fbf3f" />
+      <path d="M2 63 C 24 54, 42 72, 66 62 S 90 54, 94 59 V71 A23 23 0 0 1 71 94 H25 A23 23 0 0 1 2 71 Z" fill="#d6ec8a" />
+      <path d="M2 69 C 24 60, 42 78, 66 68 S 90 60, 94 65 V71 A23 23 0 0 1 71 94 H25 A23 23 0 0 1 2 71 Z" fill="#ffffff" />
+      <g fill="none" stroke="#ffffff" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M13 26V19a6 6 0 0 1 6-6h7" />
+        <path d="M70 13h7a6 6 0 0 1 6 6v7" />
       </g>
-      <g transform="translate(20 26) scale(2)" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M4 7l16 0" />
-        <path d="M10 11l0 6" />
-        <path d="M14 11l0 6" />
-        <path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12" />
-        <path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3" />
+      <g transform="translate(30 22) scale(.56)">
+        <rect x="24" y="2" width="16" height="7" rx="3" fill="#0e3a5b" />
+        <rect x="4" y="8" width="56" height="9" rx="4" fill="#0e3a5b" />
+        <path d="M8 19h48l-5 44a5 5 0 0 1-5 4H18a5 5 0 0 1-5-4z" fill="#0e3a5b" />
+        <path d="M24 30v24M32 30v24M40 30v24" stroke="#4fbf3f" strokeWidth="3.2" strokeLinecap="round" />
       </g>
-      <rect x="47" y="49" width="22" height="22" rx="4" fill="none" stroke="#ff5a3c" strokeWidth="4.5" />
+      <rect x="53" y="44" width="14" height="14" rx="4" fill="none" stroke="#ff5a3c" strokeWidth="3.8" />
+      <rect x="2" y="2" width="92" height="92" rx="23" fill="none" stroke="#111418" strokeWidth="4" />
     </svg>
   );
 }
