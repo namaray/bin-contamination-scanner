@@ -10,7 +10,7 @@ export function Logo({ size = 46 }: { size?: number }) {
         <path d="M8 19h48l-5 44a5 5 0 0 1-5 4H18a5 5 0 0 1-5-4z" fill="#2e9d3f" />
         <path d="M24 30v24M32 30v24M40 30v24" stroke="#ffffff" strokeOpacity=".5" strokeWidth="3.2" strokeLinecap="round" />
       </g>
-      <circle cx="62" cy="54" r="15" fill="#ffffff" fillOpacity=".55" stroke="#0e3a5b" strokeWidth="6" />
+      <circle cx="62" cy="54" r="15" fill="#ffffff" stroke="#0e3a5b" strokeWidth="6" />
       <path d="M73 65l9 9" stroke="#0e3a5b" strokeWidth="7" strokeLinecap="round" />
       <rect x="56" y="48" width="12" height="12" rx="3" fill="none" stroke="#ff5a3c" strokeWidth="3.5" />
       <rect x="2" y="2" width="92" height="92" rx="23" fill="none" stroke="#111418" strokeWidth="4" />
