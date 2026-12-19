@@ -16,7 +16,9 @@ export async function POST(request: Request) {
   }
 
   try {
-    return Response.json(await detectItems(match[2], match[1]));
+    // "any" is for the item-finding benchmark on photos that aren't bins.
+    const context = body?.context === "any" ? "any" : "bin";
+    return Response.json(await detectItems(match[2], match[1], context));
   } catch (err) {
     return errorResponse(err);
   }

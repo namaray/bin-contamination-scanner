@@ -16,6 +16,24 @@ For each item:
 
 Report only what you can see. If the image is not a bin or contains no waste, return an empty list.`;
 
+/**
+ * Benchmark-only variant for photos that are not bins (litter on the ground,
+ * rubbish piles). Same item instructions and output, minus the bin-only rules.
+ */
+const SYSTEM_ANY = `You are an inspector at a recycling facility, looking at a photo that contains waste: litter on the ground, a rubbish pile, or a bin.
+
+List every distinct visible piece of waste, including small and partially hidden ones. Do not list things that are not waste (ground, plants, furniture, vehicles, bins themselves). Treat a plastic bag as its own item; if it holds other items, give it the condition "bagged". Do not merge separate items into one.
+
+For each item:
+- label: a short, specific name ("crushed soda can", "PET water bottle", "cigarette butt").
+- material: the main material.
+- conditions: every condition that is visible. Use "clean" only if nothing else applies.
+- box_2d: tight bounding box [ymin, xmin, ymax, xmax] normalized to 0-1000.
+
+Report only what you can see. If there is no waste, return an empty list.`;
+
+export type DetectContext = "bin" | "any";
+
 const SCHEMA = {
   type: "object",
   properties: {
@@ -48,15 +66,16 @@ interface RawItem {
 const clamp = (n: number) => Math.max(0, Math.min(1000, Math.round(n)));
 
 /** Same photo + same prompt = same answer from the cache, at no quota cost. */
-export function detectItems(imageBase64: string, mimeType: string) {
-  const key = hashKey(SYSTEM, JSON.stringify(SCHEMA), mimeType, imageBase64);
-  return cached("detect", key, () => runDetect(imageBase64, mimeType));
+export function detectItems(imageBase64: string, mimeType: string, context: DetectContext = "bin") {
+  const system = context === "any" ? SYSTEM_ANY : SYSTEM;
+  const key = hashKey(system, JSON.stringify(SCHEMA), mimeType, imageBase64);
+  return cached("detect", key, () => runDetect(imageBase64, mimeType, system));
 }
 
-async function runDetect(imageBase64: string, mimeType: string) {
+async function runDetect(imageBase64: string, mimeType: string, system: string) {
   const result = await generateJson<{ items: RawItem[] }>({
     task: "vision",
-    system: SYSTEM,
+    system,
     parts: [
       { inline_data: { mime_type: mimeType, data: imageBase64 } },
       { text: "Inspect this bin and list every item." },

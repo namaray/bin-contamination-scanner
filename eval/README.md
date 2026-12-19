@@ -40,3 +40,22 @@ out mid-run, run it again later and only the unfinished photos are sent.
 - `tagged-bin.jpg`: ""Contaminated" Recycling bin" by Alan Stanton, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:%22Contaminated%22_Recycling_bin.jpg
 
 Labels for these two were drafted by Claude and need a human check.
+
+## Item-finding benchmark on outside data (TACO)
+
+The test above uses our own labels. To check item-finding on data we didn't label, there is
+a second benchmark built from [TACO](http://tacodataset.org) (Trash Annotations in Context):
+40 cluttered litter photos with about 890 items labeled by the TACO team. TACO says what
+each item is, not what a city's rules say about it, so this measures **finding items only**.
+
+```bash
+curl -L -o eval/benchmark/taco/annotations.json \
+  https://raw.githubusercontent.com/pedropro/TACO/master/data/annotations.json
+python3 -P scripts/prepare-taco.py   # downloads and shrinks the photos (not committed)
+npm run eval:detect                  # writes eval/benchmark/results.md
+```
+
+It costs one request per photo (about 50 in total), and a run stopped by the quota resumes from the cache.
+Most TACO photos are litter on the ground, not bins, so they run with the bin-only detection
+rules relaxed (`context: "any"`). TACO's rubbish-pile scenes also run with the app's normal
+bin instructions for comparison. TACO photos are CC BY 4.0 (some ODbL via OpenLitterMap).

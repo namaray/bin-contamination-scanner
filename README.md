@@ -105,6 +105,18 @@ City rules make verdicts more accurate and cut false alarms. The baseline flags 
 
 **This is a tiny, early test set** and the labels still need an independent check, so treat these numbers as a smoke test, not a result. See [`eval/README.md`](eval/README.md) to add photos and label them at `/label` (dev only). Full results are in [`eval/results.md`](eval/results.md).
 
+### Finding items on outside data (TACO)
+
+To test item-finding on photos we didn't label ourselves, `npm run eval:detect` runs 40 cluttered photos from the [TACO litter dataset](http://tacodataset.org), with 892 items labeled by the TACO team:
+
+| Item size | Found |
+|---|---|
+| Large (≥1% of the photo: bottles, boxes, bags) | **89%** of 62 |
+| Small (0.1–1%: cans, cups, wrappers) | **63%** of 171 |
+| Tiny (<0.1%: cigarette butts, caps, fragments) | 12% of 659 |
+
+88% of detections matched a labeled item, a lower bound since TACO doesn't label every piece of litter. Binspector reliably finds the items that contaminate a bin, and misses the tiny litter a bin photo rarely needs. On TACO's one photo of an actual recycling bin, it found 11 of 13 items. TACO has no per-city verdicts, so this tests finding items only. These runs used Gemini Flash models because the preferred model was overloaded. Details: [`eval/benchmark/results.md`](eval/benchmark/results.md).
+
 ## Project layout
 
 ```

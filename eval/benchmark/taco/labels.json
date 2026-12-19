@@ -1,0 +1,9282 @@
+[
+ {
+  "image": "taco-0362.jpg",
+  "tacoId": 362,
+  "scene": "trash",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/676/jQo4dTwJF3JHgNeKAbTIO0l0EpH8v36JHxKjoYHZ.jpeg",
+  "items": [
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     161,
+     941,
+     174,
+     973
+    ],
+    "areaFrac": 0.000334
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     174,
+     902,
+     195,
+     963
+    ],
+    "areaFrac": 0.000695
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     204,
+     836,
+     233,
+     877
+    ],
+    "areaFrac": 0.000626
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     211,
+     789,
+     272,
+     858
+    ],
+    "areaFrac": 0.00249
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     375,
+     646,
+     409,
+     696
+    ],
+    "areaFrac": 0.00086
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     430,
+     617,
+     495,
+     683
+    ],
+    "areaFrac": 0.001822
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     407,
+     548,
+     462,
+     659
+    ],
+    "areaFrac": 0.002973
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     422,
+     628,
+     456,
+     703
+    ],
+    "areaFrac": 0.000559
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     441,
+     424,
+     508,
+     521
+    ],
+    "areaFrac": 0.00336
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     378,
+     403,
+     424,
+     491
+    ],
+    "areaFrac": 0.002238
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     330,
+     405,
+     391,
+     474
+    ],
+    "areaFrac": 0.002953
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     351,
+     258,
+     455,
+     414
+    ],
+    "areaFrac": 0.009214
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     575,
+     173,
+     662,
+     296
+    ],
+    "areaFrac": 0.005838
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     534,
+     194,
+     583,
+     277
+    ],
+    "areaFrac": 0.002078
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     638,
+     274,
+     708,
+     349
+    ],
+    "areaFrac": 0.002848
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     654,
+     461,
+     745,
+     597
+    ],
+    "areaFrac": 0.007373
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     522,
+     431,
+     682,
+     621
+    ],
+    "areaFrac": 0.01153
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     467,
+     538,
+     529,
+     585
+    ],
+    "areaFrac": 0.001902
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     508,
+     603,
+     560,
+     661
+    ],
+    "areaFrac": 0.001097
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     438,
+     505,
+     473,
+     549
+    ],
+    "areaFrac": 0.000783
+   },
+   {
+    "label": "Crisp packet",
+    "box": [
+     638,
+     341,
+     730,
+     459
+    ],
+    "areaFrac": 0.005208
+   },
+   {
+    "label": "Crisp packet",
+    "box": [
+     626,
+     345,
+     682,
+     454
+    ],
+    "areaFrac": 0.002014
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     754,
+     481,
+     814,
+     601
+    ],
+    "areaFrac": 0.004573
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     582,
+     400,
+     649,
+     473
+    ],
+    "areaFrac": 0.003895
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     566,
+     444,
+     643,
+     525
+    ],
+    "areaFrac": 0.002579
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     564,
+     298,
+     624,
+     413
+    ],
+    "areaFrac": 0.003549
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     670,
+     145,
+     728,
+     210
+    ],
+    "areaFrac": 0.001302
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     765,
+     216,
+     802,
+     285
+    ],
+    "areaFrac": 0.000982
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     776,
+     256,
+     837,
+     321
+    ],
+    "areaFrac": 0.002349
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     702,
+     350,
+     801,
+     506
+    ],
+    "areaFrac": 0.005574
+   },
+   {
+    "label": "Other plastic bottle",
+    "box": [
+     479,
+     163,
+     550,
+     223
+    ],
+    "areaFrac": 0.002257
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     464,
+     227,
+     494,
+     310
+    ],
+    "areaFrac": 0.000684
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     316,
+     231,
+     338,
+     279
+    ],
+    "areaFrac": 0.000415
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     908,
+     154,
+     937,
+     192
+    ],
+    "areaFrac": 0.00061
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     599,
+     497,
+     646,
+     540
+    ],
+    "areaFrac": 0.001007
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     521,
+     350,
+     543,
+     380
+    ],
+    "areaFrac": 0.000258
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     550,
+     314,
+     577,
+     341
+    ],
+    "areaFrac": 0.000541
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     580,
+     282,
+     608,
+     311
+    ],
+    "areaFrac": 0.000404
+   }
+  ]
+ },
+ {
+  "image": "taco-1353.jpg",
+  "tacoId": 1353,
+  "scene": "trash",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48580353981.jpg",
+  "items": [
+   {
+    "label": "Garbage bag",
+    "box": [
+     0,
+     0,
+     38,
+     144
+    ],
+    "areaFrac": 0.004634
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     444,
+     656,
+     465,
+     699
+    ],
+    "areaFrac": 0.000664
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     476,
+     798,
+     481,
+     809
+    ],
+    "areaFrac": 3.1e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     520,
+     214,
+     527,
+     227
+    ],
+    "areaFrac": 6.1e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     470,
+     623,
+     476,
+     631
+    ],
+    "areaFrac": 2.3e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     537,
+     748,
+     547,
+     760
+    ],
+    "areaFrac": 7.3e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     553,
+     917,
+     560,
+     926
+    ],
+    "areaFrac": 3.4e-05
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     426,
+     728,
+     441,
+     737
+    ],
+    "areaFrac": 9.5e-05
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     403,
+     445,
+     424,
+     464
+    ],
+    "areaFrac": 0.000231
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     420,
+     458,
+     431,
+     478
+    ],
+    "areaFrac": 0.000105
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     412,
+     237,
+     440,
+     253
+    ],
+    "areaFrac": 0.000278
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     504,
+     131,
+     510,
+     141
+    ],
+    "areaFrac": 3.9e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     431,
+     50,
+     447,
+     65
+    ],
+    "areaFrac": 0.000109
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     531,
+     616,
+     539,
+     625
+    ],
+    "areaFrac": 4.6e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     560,
+     804,
+     571,
+     822
+    ],
+    "areaFrac": 0.000107
+   },
+   {
+    "label": "Other plastic container",
+    "box": [
+     457,
+     847,
+     474,
+     883
+    ],
+    "areaFrac": 0.000487
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     421,
+     837,
+     438,
+     873
+    ],
+    "areaFrac": 0.00031
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     460,
+     916,
+     468,
+     927
+    ],
+    "areaFrac": 5.9e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     502,
+     908,
+     513,
+     932
+    ],
+    "areaFrac": 0.000183
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     422,
+     678,
+     430,
+     693
+    ],
+    "areaFrac": 6.7e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     471,
+     520,
+     478,
+     528
+    ],
+    "areaFrac": 3.5e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     432,
+     482,
+     440,
+     493
+    ],
+    "areaFrac": 2.7e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0455.jpg",
+  "tacoId": 455,
+  "scene": "trash",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/nH5P1qsKPprnAnN0Es0ewk0giMe1An7QRavhyBdC.jpeg",
+  "items": [
+   {
+    "label": "Corrugated carton",
+    "box": [
+     203,
+     201,
+     678,
+     576
+    ],
+    "areaFrac": 0.088161
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     535,
+     211,
+     587,
+     272
+    ],
+    "areaFrac": 0.002326
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     586,
+     223,
+     691,
+     270
+    ],
+    "areaFrac": 0.004173
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     577,
+     269,
+     683,
+     313
+    ],
+    "areaFrac": 0.002808
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     589,
+     287,
+     678,
+     350
+    ],
+    "areaFrac": 0.002483
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     689,
+     196,
+     753,
+     280
+    ],
+    "areaFrac": 0.004875
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     749,
+     188,
+     844,
+     243
+    ],
+    "areaFrac": 0.003922
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     754,
+     244,
+     869,
+     309
+    ],
+    "areaFrac": 0.004799
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     773,
+     314,
+     883,
+     393
+    ],
+    "areaFrac": 0.004933
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     687,
+     281,
+     777,
+     362
+    ],
+    "areaFrac": 0.00451
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     656,
+     326,
+     744,
+     411
+    ],
+    "areaFrac": 0.004271
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     543,
+     443,
+     659,
+     524
+    ],
+    "areaFrac": 0.004886
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     717,
+     484,
+     839,
+     545
+    ],
+    "areaFrac": 0.005298
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     340,
+     567,
+     466,
+     636
+    ],
+    "areaFrac": 0.004923
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     290,
+     612,
+     401,
+     710
+    ],
+    "areaFrac": 0.006487
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     407,
+     841,
+     546,
+     911
+    ],
+    "areaFrac": 0.007469
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     305,
+     692,
+     327,
+     706
+    ],
+    "areaFrac": 0.000201
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     558,
+     501,
+     567,
+     512
+    ],
+    "areaFrac": 3.9e-05
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     758,
+     286,
+     770,
+     297
+    ],
+    "areaFrac": 6.8e-05
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     460,
+     615,
+     469,
+     625
+    ],
+    "areaFrac": 4e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0099.jpg",
+  "tacoId": 99,
+  "scene": "trash",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/40888924973.jpg",
+  "items": [
+   {
+    "label": "Other carton",
+    "box": [
+     0,
+     0,
+     517,
+     624
+    ],
+    "areaFrac": 0.173278
+   },
+   {
+    "label": "Drink carton",
+    "box": [
+     22,
+     21,
+     222,
+     331
+    ],
+    "areaFrac": 0.037121
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     335,
+     0,
+     873,
+     791
+    ],
+    "areaFrac": 0.249082
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     264,
+     450,
+     368,
+     700
+    ],
+    "areaFrac": 0.018155
+   },
+   {
+    "label": "Food Can",
+    "box": [
+     123,
+     615,
+     297,
+     837
+    ],
+    "areaFrac": 0.028441
+   },
+   {
+    "label": "Food Can",
+    "box": [
+     309,
+     756,
+     471,
+     1000
+    ],
+    "areaFrac": 0.032571
+   },
+   {
+    "label": "Toilet tube",
+    "box": [
+     223,
+     692,
+     388,
+     938
+    ],
+    "areaFrac": 0.017933
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     353,
+     937,
+     402,
+     1000
+    ],
+    "areaFrac": 0.001009
+   },
+   {
+    "label": "Other plastic bottle",
+    "box": [
+     485,
+     390,
+     880,
+     999
+    ],
+    "areaFrac": 0.086312
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     816,
+     389,
+     881,
+     460
+    ],
+    "areaFrac": 0.001765
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     797,
+     0,
+     986,
+     355
+    ],
+    "areaFrac": 0.039684
+   },
+   {
+    "label": "Aluminium foil",
+    "box": [
+     762,
+     302,
+     937,
+     589
+    ],
+    "areaFrac": 0.025634
+   },
+   {
+    "label": "Aluminium foil",
+    "box": [
+     732,
+     591,
+     1000,
+     1000
+    ],
+    "areaFrac": 0.080364
+   }
+  ]
+ },
+ {
+  "image": "taco-1453.jpg",
+  "tacoId": 1453,
+  "scene": "trash",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48661146641.jpg",
+  "items": [
+   {
+    "label": "Drink carton",
+    "box": [
+     558,
+     176,
+     631,
+     233
+    ],
+    "areaFrac": 0.002358
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     613,
+     171,
+     620,
+     188
+    ],
+    "areaFrac": 8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     549,
+     226,
+     613,
+     270
+    ],
+    "areaFrac": 0.001795
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     900,
+     562,
+     911,
+     596
+    ],
+    "areaFrac": 0.000285
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     846,
+     602,
+     866,
+     620
+    ],
+    "areaFrac": 0.000176
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     763,
+     557,
+     773,
+     574
+    ],
+    "areaFrac": 8.5e-05
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     750,
+     636,
+     775,
+     647
+    ],
+    "areaFrac": 0.000124
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     828,
+     548,
+     899,
+     612
+    ],
+    "areaFrac": 0.002174
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     810,
+     895,
+     840,
+     908
+    ],
+    "areaFrac": 0.000221
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     674,
+     556,
+     691,
+     561
+    ],
+    "areaFrac": 6.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     728,
+     229,
+     743,
+     244
+    ],
+    "areaFrac": 9.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     988,
+     925,
+     999,
+     941
+    ],
+    "areaFrac": 8.8e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0098.jpg",
+  "tacoId": 98,
+  "scene": "trash",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/47066101834.jpg",
+  "items": [
+   {
+    "label": "Food Can",
+    "box": [
+     529,
+     0,
+     902,
+     347
+    ],
+    "areaFrac": 0.080598
+   },
+   {
+    "label": "Food Can",
+    "box": [
+     384,
+     314,
+     591,
+     707
+    ],
+    "areaFrac": 0.043827
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     215,
+     0,
+     644,
+     358
+    ],
+    "areaFrac": 0.109552
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     491,
+     82,
+     1000,
+     1000
+    ],
+    "areaFrac": 0.301516
+   },
+   {
+    "label": "Garbage bag",
+    "box": [
+     0,
+     0,
+     336,
+     1000
+    ],
+    "areaFrac": 0.072435
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     30,
+     270,
+     401,
+     1000
+    ],
+    "areaFrac": 0.130712
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     394,
+     699,
+     687,
+     1000
+    ],
+    "areaFrac": 0.0539
+   },
+   {
+    "label": "Disposable food container",
+    "box": [
+     48,
+     0,
+     403,
+     626
+    ],
+    "areaFrac": 0.114124
+   },
+   {
+    "label": "Spread tub",
+    "box": [
+     22,
+     259,
+     72,
+     469
+    ],
+    "areaFrac": 0.006553
+   },
+   {
+    "label": "Tissues",
+    "box": [
+     26,
+     177,
+     83,
+     296
+    ],
+    "areaFrac": 0.003203
+   }
+  ]
+ },
+ {
+  "image": "taco-1215.jpg",
+  "tacoId": 1215,
+  "scene": "trash",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/47066847104.jpg",
+  "items": [
+   {
+    "label": "Plastic straw",
+    "box": [
+     634,
+     245,
+     666,
+     287
+    ],
+    "areaFrac": 0.000254
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     630,
+     258,
+     660,
+     298
+    ],
+    "areaFrac": 0.000238
+   },
+   {
+    "label": "Single-use carrier bag",
+    "box": [
+     656,
+     234,
+     821,
+     469
+    ],
+    "areaFrac": 0.024681
+   },
+   {
+    "label": "Single-use carrier bag",
+    "box": [
+     584,
+     446,
+     842,
+     675
+    ],
+    "areaFrac": 0.035251
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     788,
+     529,
+     845,
+     585
+    ],
+    "areaFrac": 0.001979
+   },
+   {
+    "label": "Pizza box",
+    "box": [
+     514,
+     199,
+     761,
+     743
+    ],
+    "areaFrac": 0.045919
+   },
+   {
+    "label": "Drink carton",
+    "box": [
+     643,
+     420,
+     699,
+     473
+    ],
+    "areaFrac": 0.001466
+   },
+   {
+    "label": "Paper cup",
+    "box": [
+     756,
+     658,
+     798,
+     705
+    ],
+    "areaFrac": 0.001258
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     457,
+     343,
+     461,
+     359
+    ],
+    "areaFrac": 4.3e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0689.jpg",
+  "tacoId": 689,
+  "scene": "trash",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/32911552327.jpg",
+  "items": [
+   {
+    "label": "Crisp packet",
+    "box": [
+     236,
+     135,
+     576,
+     609
+    ],
+    "areaFrac": 0.081627
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     365,
+     299,
+     789,
+     880
+    ],
+    "areaFrac": 0.120333
+   },
+   {
+    "label": "Garbage bag",
+    "box": [
+     608,
+     346,
+     961,
+     868
+    ],
+    "areaFrac": 0.0603
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     695,
+     384,
+     884,
+     690
+    ],
+    "areaFrac": 0.036313
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     487,
+     329,
+     638,
+     667
+    ],
+    "areaFrac": 0.006857
+   },
+   {
+    "label": "Meal carton",
+    "box": [
+     479,
+     9,
+     972,
+     423
+    ],
+    "areaFrac": 0.122664
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     570,
+     185,
+     856,
+     349
+    ],
+    "areaFrac": 0.026759
+   }
+  ]
+ },
+ {
+  "image": "taco-0409.jpg",
+  "tacoId": 409,
+  "scene": "trash",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/20/dRFSjMiVKv6YSR7QOHBY61qRnZXIjQsJ4pFdCnN0.jpeg",
+  "items": [
+   {
+    "label": "Disposable plastic cup",
+    "box": [
+     185,
+     192,
+     796,
+     656
+    ],
+    "areaFrac": 0.142099
+   },
+   {
+    "label": "Plastic lid",
+    "box": [
+     404,
+     461,
+     792,
+     656
+    ],
+    "areaFrac": 0.026748
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     543,
+     483,
+     830,
+     684
+    ],
+    "areaFrac": 0.008199
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     272,
+     310,
+     862,
+     609
+    ],
+    "areaFrac": 0.079616
+   }
+  ]
+ },
+ {
+  "image": "taco-0209.jpg",
+  "tacoId": 209,
+  "scene": "trash",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48694211097.jpg",
+  "items": [
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     0,
+     0,
+     591,
+     741
+    ],
+    "areaFrac": 0.392863
+   },
+   {
+    "label": "Corrugated carton",
+    "box": [
+     834,
+     1,
+     1000,
+     779
+    ],
+    "areaFrac": 0.029724
+   },
+   {
+    "label": "Corrugated carton",
+    "box": [
+     0,
+     0,
+     948,
+     993
+    ],
+    "areaFrac": 0.912481
+   }
+  ]
+ },
+ {
+  "image": "taco-0212.jpg",
+  "tacoId": 212,
+  "scene": "trash",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48694210407.jpg",
+  "items": [
+   {
+    "label": "Pizza box",
+    "box": [
+     327,
+     174,
+     609,
+     819
+    ],
+    "areaFrac": 0.073605
+   },
+   {
+    "label": "Corrugated carton",
+    "box": [
+     813,
+     106,
+     1000,
+     997
+    ],
+    "areaFrac": 0.087305
+   },
+   {
+    "label": "Corrugated carton",
+    "box": [
+     922,
+     381,
+     1000,
+     974
+    ],
+    "areaFrac": 0.027612
+   }
+  ]
+ },
+ {
+  "image": "taco-0454.jpg",
+  "tacoId": 454,
+  "scene": "trash",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/18/i1mS6qhwLminzBdzf0CE01FOluGp6EKkFUw0u2h0.jpeg",
+  "items": [
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     494,
+     90,
+     603,
+     155
+    ],
+    "areaFrac": 0.005362
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     369,
+     548,
+     427,
+     580
+    ],
+    "areaFrac": 0.001108
+   },
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     371,
+     707,
+     575,
+     900
+    ],
+    "areaFrac": 0.014156
+   }
+  ]
+ },
+ {
+  "image": "taco-1107.jpg",
+  "tacoId": 1107,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/40889614263.jpg",
+  "items": [
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     500,
+     418,
+     529,
+     436
+    ],
+    "areaFrac": 0.000335
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     534,
+     456,
+     561,
+     483
+    ],
+    "areaFrac": 0.000303
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     528,
+     466,
+     557,
+     495
+    ],
+    "areaFrac": 0.00035
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     0,
+     677,
+     17,
+     703
+    ],
+    "areaFrac": 0.000257
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     278,
+     546,
+     290,
+     585
+    ],
+    "areaFrac": 0.000282
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     302,
+     576,
+     329,
+     590
+    ],
+    "areaFrac": 0.00025
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     276,
+     514,
+     299,
+     530
+    ],
+    "areaFrac": 0.000228
+   },
+   {
+    "label": "Other plastic bottle",
+    "box": [
+     751,
+     355,
+     785,
+     393
+    ],
+    "areaFrac": 0.000462
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     17,
+     683,
+     31,
+     704
+    ],
+    "areaFrac": 0.000168
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     45,
+     631,
+     66,
+     657
+    ],
+    "areaFrac": 0.00043
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     12,
+     699,
+     31,
+     731
+    ],
+    "areaFrac": 0.000383
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     41,
+     656,
+     52,
+     666
+    ],
+    "areaFrac": 8.3e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     44,
+     666,
+     54,
+     683
+    ],
+    "areaFrac": 0.000138
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     46,
+     679,
+     59,
+     704
+    ],
+    "areaFrac": 0.000237
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     122,
+     622,
+     133,
+     633
+    ],
+    "areaFrac": 7.1e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     120,
+     654,
+     131,
+     672
+    ],
+    "areaFrac": 0.000103
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     145,
+     618,
+     157,
+     632
+    ],
+    "areaFrac": 0.000127
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     159,
+     594,
+     165,
+     605
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     168,
+     622,
+     174,
+     631
+    ],
+    "areaFrac": 3.8e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     197,
+     598,
+     210,
+     617
+    ],
+    "areaFrac": 0.000115
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     180,
+     579,
+     187,
+     587
+    ],
+    "areaFrac": 3.1e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     307,
+     538,
+     321,
+     574
+    ],
+    "areaFrac": 0.00032
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     324,
+     554,
+     333,
+     585
+    ],
+    "areaFrac": 0.000174
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     357,
+     567,
+     365,
+     590
+    ],
+    "areaFrac": 0.000142
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     344,
+     623,
+     351,
+     629
+    ],
+    "areaFrac": 2.8e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     254,
+     797,
+     269,
+     825
+    ],
+    "areaFrac": 0.000222
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     559,
+     700,
+     574,
+     720
+    ],
+    "areaFrac": 0.0002
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     474,
+     570,
+     491,
+     585
+    ],
+    "areaFrac": 0.000161
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     246,
+     621,
+     257,
+     632
+    ],
+    "areaFrac": 6.3e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     669,
+     372,
+     691,
+     409
+    ],
+    "areaFrac": 0.000695
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     585,
+     401,
+     592,
+     409
+    ],
+    "areaFrac": 4.1e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     412,
+     457,
+     434,
+     484
+    ],
+    "areaFrac": 0.000428
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     568,
+     429,
+     596,
+     472
+    ],
+    "areaFrac": 0.000713
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     574,
+     473,
+     585,
+     487
+    ],
+    "areaFrac": 0.000108
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     478,
+     583,
+     487,
+     596
+    ],
+    "areaFrac": 0.000103
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     447,
+     575,
+     453,
+     580
+    ],
+    "areaFrac": 2.1e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     483,
+     426,
+     500,
+     438
+    ],
+    "areaFrac": 0.000138
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     775,
+     300,
+     787,
+     316
+    ],
+    "areaFrac": 0.000137
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     830,
+     292,
+     858,
+     319
+    ],
+    "areaFrac": 0.000433
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     614,
+     405,
+     627,
+     417
+    ],
+    "areaFrac": 9.8e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     527,
+     428,
+     532,
+     445
+    ],
+    "areaFrac": 4.9e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     440,
+     496,
+     462,
+     525
+    ],
+    "areaFrac": 0.000396
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     893,
+     304,
+     907,
+     333
+    ],
+    "areaFrac": 0.000118
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     947,
+     219,
+     958,
+     233
+    ],
+    "areaFrac": 7.9e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     817,
+     292,
+     828,
+     307
+    ],
+    "areaFrac": 5.4e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     670,
+     408,
+     694,
+     416
+    ],
+    "areaFrac": 0.000114
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     684,
+     358,
+     696,
+     369
+    ],
+    "areaFrac": 4.3e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     853,
+     323,
+     869,
+     333
+    ],
+    "areaFrac": 0.000126
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     767,
+     320,
+     790,
+     351
+    ],
+    "areaFrac": 0.000389
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     838,
+     325,
+     845,
+     335
+    ],
+    "areaFrac": 5.9e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     826,
+     317,
+     834,
+     324
+    ],
+    "areaFrac": 3.5e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     433,
+     455,
+     440,
+     467
+    ],
+    "areaFrac": 3.9e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     707,
+     366,
+     726,
+     399
+    ],
+    "areaFrac": 0.00042
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     724,
+     367,
+     737,
+     386
+    ],
+    "areaFrac": 0.00014
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     757,
+     351,
+     767,
+     358
+    ],
+    "areaFrac": 4.5e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     731,
+     359,
+     740,
+     370
+    ],
+    "areaFrac": 5.7e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     738,
+     373,
+     755,
+     403
+    ],
+    "areaFrac": 0.000316
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     814,
+     315,
+     823,
+     324
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     837,
+     357,
+     850,
+     367
+    ],
+    "areaFrac": 8.7e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     908,
+     316,
+     920,
+     333
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     908,
+     335,
+     925,
+     351
+    ],
+    "areaFrac": 0.000145
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     974,
+     273,
+     983,
+     288
+    ],
+    "areaFrac": 8.9e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     985,
+     266,
+     996,
+     280
+    ],
+    "areaFrac": 7.6e-05
+   },
+   {
+    "label": "Paper cup",
+    "box": [
+     98,
+     639,
+     110,
+     658
+    ],
+    "areaFrac": 0.000137
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     173,
+     612,
+     190,
+     647
+    ],
+    "areaFrac": 0.00035
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     0,
+     700,
+     14,
+     747
+    ],
+    "areaFrac": 0.000508
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     343,
+     507,
+     363,
+     532
+    ],
+    "areaFrac": 0.000285
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     477,
+     531,
+     495,
+     555
+    ],
+    "areaFrac": 0.000317
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     497,
+     461,
+     519,
+     491
+    ],
+    "areaFrac": 0.000447
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     507,
+     483,
+     532,
+     520
+    ],
+    "areaFrac": 0.000366
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     472,
+     462,
+     496,
+     495
+    ],
+    "areaFrac": 0.000373
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     641,
+     375,
+     669,
+     417
+    ],
+    "areaFrac": 0.000666
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     461,
+     514,
+     482,
+     542
+    ],
+    "areaFrac": 0.000384
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     319,
+     773,
+     328,
+     801
+    ],
+    "areaFrac": 0.000197
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     199,
+     799,
+     214,
+     811
+    ],
+    "areaFrac": 0.00014
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     55,
+     871,
+     65,
+     890
+    ],
+    "areaFrac": 0.0001
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     479,
+     895,
+     502,
+     915
+    ],
+    "areaFrac": 0.000254
+   },
+   {
+    "label": "Plastic lid",
+    "box": [
+     649,
+     429,
+     655,
+     438
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Plastic lid",
+    "box": [
+     742,
+     400,
+     755,
+     409
+    ],
+    "areaFrac": 8.2e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     370,
+     478,
+     394,
+     484
+    ],
+    "areaFrac": 3.8e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     391,
+     467,
+     414,
+     475
+    ],
+    "areaFrac": 3.2e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     844,
+     358,
+     883,
+     369
+    ],
+    "areaFrac": 8.7e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     202,
+     569,
+     220,
+     581
+    ],
+    "areaFrac": 3.7e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     858,
+     355,
+     864,
+     363
+    ],
+    "areaFrac": 4.5e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     768,
+     355,
+     773,
+     362
+    ],
+    "areaFrac": 2.2e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     789,
+     345,
+     795,
+     353
+    ],
+    "areaFrac": 3.6e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     801,
+     350,
+     807,
+     357
+    ],
+    "areaFrac": 2.8e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     991,
+     290,
+     997,
+     297
+    ],
+    "areaFrac": 3.3e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     871,
+     331,
+     877,
+     339
+    ],
+    "areaFrac": 2.4e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     811,
+     337,
+     817,
+     343
+    ],
+    "areaFrac": 2.1e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-1321.jpg",
+  "tacoId": 1321,
+  "scene": "other",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48603732432.jpg",
+  "items": [
+   {
+    "label": "Glass bottle",
+    "box": [
+     282,
+     506,
+     346,
+     567
+    ],
+    "areaFrac": 0.001922
+   },
+   {
+    "label": "Glass bottle",
+    "box": [
+     413,
+     608,
+     529,
+     677
+    ],
+    "areaFrac": 0.004948
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     417,
+     520,
+     432,
+     533
+    ],
+    "areaFrac": 5.5e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     451,
+     532,
+     479,
+     550
+    ],
+    "areaFrac": 0.000266
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     457,
+     733,
+     514,
+     775
+    ],
+    "areaFrac": 0.001757
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     545,
+     871,
+     576,
+     905
+    ],
+    "areaFrac": 0.000613
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     373,
+     732,
+     386,
+     744
+    ],
+    "areaFrac": 9.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     370,
+     632,
+     381,
+     641
+    ],
+    "areaFrac": 6.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     256,
+     597,
+     299,
+     612
+    ],
+    "areaFrac": 0.000411
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     375,
+     565,
+     386,
+     580
+    ],
+    "areaFrac": 8.9e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     444,
+     579,
+     458,
+     598
+    ],
+    "areaFrac": 0.000115
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     451,
+     664,
+     471,
+     681
+    ],
+    "areaFrac": 0.000211
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     516,
+     543,
+     542,
+     557
+    ],
+    "areaFrac": 0.000215
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     621,
+     464,
+     644,
+     516
+    ],
+    "areaFrac": 0.000751
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     630,
+     350,
+     649,
+     365
+    ],
+    "areaFrac": 0.000148
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     577,
+     619,
+     640,
+     639
+    ],
+    "areaFrac": 0.000644
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     533,
+     650,
+     584,
+     702
+    ],
+    "areaFrac": 0.001779
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     674,
+     600,
+     692,
+     620
+    ],
+    "areaFrac": 0.000225
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     513,
+     581,
+     538,
+     623
+    ],
+    "areaFrac": 0.000486
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     591,
+     664,
+     612,
+     673
+    ],
+    "areaFrac": 0.000132
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     538,
+     699,
+     582,
+     721
+    ],
+    "areaFrac": 0.000561
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     621,
+     711,
+     631,
+     728
+    ],
+    "areaFrac": 0.000105
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     618,
+     685,
+     637,
+     700
+    ],
+    "areaFrac": 0.000158
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     628,
+     685,
+     656,
+     692
+    ],
+    "areaFrac": 0.000129
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     647,
+     703,
+     661,
+     714
+    ],
+    "areaFrac": 5.4e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     581,
+     518,
+     593,
+     530
+    ],
+    "areaFrac": 9e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     608,
+     638,
+     630,
+     653
+    ],
+    "areaFrac": 0.000146
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     821,
+     494,
+     835,
+     511
+    ],
+    "areaFrac": 0.000169
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     620,
+     663,
+     631,
+     675
+    ],
+    "areaFrac": 3.6e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     619,
+     680,
+     633,
+     685
+    ],
+    "areaFrac": 3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     723,
+     614,
+     733,
+     632
+    ],
+    "areaFrac": 7.2e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     637,
+     661,
+     650,
+     672
+    ],
+    "areaFrac": 6.8e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     540,
+     608,
+     547,
+     616
+    ],
+    "areaFrac": 2.5e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     609,
+     586,
+     620,
+     593
+    ],
+    "areaFrac": 4.6e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     733,
+     639,
+     744,
+     652
+    ],
+    "areaFrac": 4.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     758,
+     742,
+     779,
+     749
+    ],
+    "areaFrac": 7.9e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     793,
+     828,
+     809,
+     834
+    ],
+    "areaFrac": 7.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     350,
+     648,
+     360,
+     658
+    ],
+    "areaFrac": 4.4e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     633,
+     647,
+     641,
+     659
+    ],
+    "areaFrac": 5.1e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     640,
+     639,
+     653,
+     645
+    ],
+    "areaFrac": 3.4e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     700,
+     645,
+     717,
+     652
+    ],
+    "areaFrac": 4.5e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     715,
+     655,
+     725,
+     662
+    ],
+    "areaFrac": 2.9e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     441,
+     664,
+     452,
+     677
+    ],
+    "areaFrac": 7.1e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     487,
+     681,
+     494,
+     688
+    ],
+    "areaFrac": 2.5e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     459,
+     303,
+     474,
+     330
+    ],
+    "areaFrac": 0.000243
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     879,
+     681,
+     888,
+     700
+    ],
+    "areaFrac": 7e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     728,
+     834,
+     743,
+     848
+    ],
+    "areaFrac": 0.000116
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     366,
+     625,
+     371,
+     634
+    ],
+    "areaFrac": 2.2e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     245,
+     892,
+     260,
+     902
+    ],
+    "areaFrac": 6.5e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     248,
+     902,
+     262,
+     915
+    ],
+    "areaFrac": 9.4e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     228,
+     896,
+     248,
+     917
+    ],
+    "areaFrac": 0.000194
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     228,
+     919,
+     237,
+     930
+    ],
+    "areaFrac": 5.8e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     958,
+     588,
+     968,
+     608
+    ],
+    "areaFrac": 0.000102
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     8,
+     729,
+     18,
+     748
+    ],
+    "areaFrac": 9.6e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0363.jpg",
+  "tacoId": 363,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/676/zCsy39yWXxtL05ZYqPYICpc0ZTYjSHON7WyqwYVc.jpeg",
+  "items": [
+   {
+    "label": "Plastic film",
+    "box": [
+     160,
+     26,
+     181,
+     75
+    ],
+    "areaFrac": 0.000758
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     493,
+     114,
+     604,
+     208
+    ],
+    "areaFrac": 0.005702
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     459,
+     90,
+     499,
+     128
+    ],
+    "areaFrac": 0.000738
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     575,
+     193,
+     654,
+     282
+    ],
+    "areaFrac": 0.00418
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     556,
+     245,
+     684,
+     414
+    ],
+    "areaFrac": 0.01114
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     595,
+     388,
+     731,
+     480
+    ],
+    "areaFrac": 0.00847
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     754,
+     278,
+     942,
+     446
+    ],
+    "areaFrac": 0.014451
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     122,
+     700,
+     176,
+     773
+    ],
+    "areaFrac": 0.002112
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     448,
+     552,
+     479,
+     587
+    ],
+    "areaFrac": 0.000566
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     557,
+     630,
+     571,
+     645
+    ],
+    "areaFrac": 0.000102
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     524,
+     695,
+     542,
+     708
+    ],
+    "areaFrac": 0.000113
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     516,
+     761,
+     537,
+     775
+    ],
+    "areaFrac": 0.000142
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     545,
+     857,
+     580,
+     900
+    ],
+    "areaFrac": 0.000691
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     182,
+     544,
+     206,
+     557
+    ],
+    "areaFrac": 8e-05
+   },
+   {
+    "label": "Plastic lid",
+    "box": [
+     194,
+     553,
+     212,
+     564
+    ],
+    "areaFrac": 0.000162
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     523,
+     198,
+     550,
+     232
+    ],
+    "areaFrac": 0.000479
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     597,
+     80,
+     664,
+     125
+    ],
+    "areaFrac": 0.002139
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     663,
+     196,
+     694,
+     239
+    ],
+    "areaFrac": 0.000832
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     939,
+     644,
+     999,
+     726
+    ],
+    "areaFrac": 0.002349
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     653,
+     868,
+     701,
+     929
+    ],
+    "areaFrac": 0.00204
+   },
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     445,
+     630,
+     487,
+     668
+    ],
+    "areaFrac": 0.000604
+   },
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     384,
+     666,
+     414,
+     703
+    ],
+    "areaFrac": 0.000444
+   },
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     496,
+     688,
+     534,
+     712
+    ],
+    "areaFrac": 0.000513
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     410,
+     336,
+     434,
+     354
+    ],
+    "areaFrac": 0.000244
+   },
+   {
+    "label": "Other plastic container",
+    "box": [
+     493,
+     417,
+     531,
+     456
+    ],
+    "areaFrac": 0.001042
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     529,
+     386,
+     601,
+     426
+    ],
+    "areaFrac": 0.001751
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     556,
+     336,
+     591,
+     373
+    ],
+    "areaFrac": 0.000914
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     568,
+     402,
+     612,
+     436
+    ],
+    "areaFrac": 0.000933
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     576,
+     371,
+     594,
+     398
+    ],
+    "areaFrac": 0.00028
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     667,
+     559,
+     703,
+     597
+    ],
+    "areaFrac": 0.000894
+   },
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     892,
+     560,
+     936,
+     607
+    ],
+    "areaFrac": 0.001343
+   },
+   {
+    "label": "Styrofoam piece",
+    "box": [
+     503,
+     339,
+     537,
+     364
+    ],
+    "areaFrac": 0.000354
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     493,
+     346,
+     521,
+     365
+    ],
+    "areaFrac": 0.00015
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     533,
+     610,
+     551,
+     640
+    ],
+    "areaFrac": 0.000148
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     539,
+     839,
+     586,
+     894
+    ],
+    "areaFrac": 0.000206
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     767,
+     210,
+     794,
+     234
+    ],
+    "areaFrac": 0.000491
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     902,
+     670,
+     922,
+     686
+    ],
+    "areaFrac": 0.000145
+   }
+  ]
+ },
+ {
+  "image": "taco-0426.jpg",
+  "tacoId": 426,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/07/01/NTfw2J2nvcvaAZ89uoLP8KuxGfySGWEOmFuhlKST.jpeg",
+  "items": [
+   {
+    "label": "Plastic straw",
+    "box": [
+     224,
+     475,
+     254,
+     607
+    ],
+    "areaFrac": 0.000762
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     116,
+     406,
+     125,
+     531
+    ],
+    "areaFrac": 0.000537
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     57,
+     371,
+     204,
+     426
+    ],
+    "areaFrac": 0.00099
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     462,
+     714,
+     628,
+     761
+    ],
+    "areaFrac": 0.001028
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     321,
+     346,
+     446,
+     413
+    ],
+    "areaFrac": 0.001103
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     221,
+     130,
+     332,
+     200
+    ],
+    "areaFrac": 0.000865
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     751,
+     372,
+     783,
+     489
+    ],
+    "areaFrac": 0.000913
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     523,
+     392,
+     623,
+     465
+    ],
+    "areaFrac": 0.000985
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     242,
+     207,
+     302,
+     216
+    ],
+    "areaFrac": 0.00037
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     480,
+     149,
+     527,
+     208
+    ],
+    "areaFrac": 0.000444
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     629,
+     50,
+     662,
+     146
+    ],
+    "areaFrac": 0.000478
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     513,
+     360,
+     536,
+     439
+    ],
+    "areaFrac": 0.000418
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     767,
+     354,
+     829,
+     361
+    ],
+    "areaFrac": 0.000415
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     656,
+     353,
+     674,
+     361
+    ],
+    "areaFrac": 9.4e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     796,
+     266,
+     878,
+     362
+    ],
+    "areaFrac": 0.000882
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     809,
+     378,
+     869,
+     417
+    ],
+    "areaFrac": 0.000508
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     612,
+     12,
+     667,
+     94
+    ],
+    "areaFrac": 0.000427
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     580,
+     107,
+     588,
+     150
+    ],
+    "areaFrac": 0.000182
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     642,
+     26,
+     655,
+     118
+    ],
+    "areaFrac": 0.000387
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     652,
+     128,
+     657,
+     143
+    ],
+    "areaFrac": 4.6e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     563,
+     396,
+     592,
+     411
+    ],
+    "areaFrac": 0.000135
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     284,
+     186,
+     305,
+     199
+    ],
+    "areaFrac": 0.000116
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     437,
+     314,
+     441,
+     374
+    ],
+    "areaFrac": 0.00013
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     759,
+     127,
+     777,
+     139
+    ],
+    "areaFrac": 0.000125
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     197,
+     193,
+     281,
+     237
+    ],
+    "areaFrac": 0.002196
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     422,
+     207,
+     510,
+     276
+    ],
+    "areaFrac": 0.003965
+   },
+   {
+    "label": "Drink carton",
+    "box": [
+     374,
+     191,
+     441,
+     245
+    ],
+    "areaFrac": 0.00104
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     286,
+     222,
+     305,
+     239
+    ],
+    "areaFrac": 0.000161
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     272,
+     340,
+     367,
+     371
+    ],
+    "areaFrac": 0.001217
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     962,
+     137,
+     1000,
+     172
+    ],
+    "areaFrac": 0.000612
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     970,
+     182,
+     984,
+     198
+    ],
+    "areaFrac": 0.000115
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     503,
+     301,
+     531,
+     379
+    ],
+    "areaFrac": 0.001007
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     381,
+     188,
+     448,
+     246
+    ],
+    "areaFrac": 0.001824
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     735,
+     102,
+     752,
+     148
+    ],
+    "areaFrac": 0.0004
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     395,
+     677,
+     416,
+     696
+    ],
+    "areaFrac": 0.000171
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     602,
+     731,
+     615,
+     752
+    ],
+    "areaFrac": 0.000188
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     444,
+     731,
+     506,
+     830
+    ],
+    "areaFrac": 0.002192
+   }
+  ]
+ },
+ {
+  "image": "taco-0727.jpg",
+  "tacoId": 727,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/40889060803.jpg",
+  "items": [
+   {
+    "label": "Drink can",
+    "box": [
+     465,
+     504,
+     551,
+     593
+    ],
+    "areaFrac": 0.005457
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     536,
+     505,
+     549,
+     521
+    ],
+    "areaFrac": 0.000138
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     471,
+     751,
+     534,
+     779
+    ],
+    "areaFrac": 0.000972
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     860,
+     78,
+     881,
+     96
+    ],
+    "areaFrac": 0.000208
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     346,
+     141,
+     358,
+     151
+    ],
+    "areaFrac": 7.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     415,
+     158,
+     425,
+     169
+    ],
+    "areaFrac": 7.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     151,
+     143,
+     154,
+     158
+    ],
+    "areaFrac": 3.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     164,
+     170,
+     173,
+     176
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     186,
+     154,
+     190,
+     164
+    ],
+    "areaFrac": 3.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     217,
+     181,
+     227,
+     189
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     300,
+     117,
+     308,
+     131
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     213,
+     256,
+     220,
+     275
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     142,
+     245,
+     148,
+     261
+    ],
+    "areaFrac": 4.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     123,
+     315,
+     129,
+     328
+    ],
+    "areaFrac": 3.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     97,
+     372,
+     100,
+     390
+    ],
+    "areaFrac": 4.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     78,
+     327,
+     81,
+     337
+    ],
+    "areaFrac": 2.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     46,
+     359,
+     51,
+     372
+    ],
+    "areaFrac": 3.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     86,
+     373,
+     93,
+     387
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     61,
+     359,
+     67,
+     373
+    ],
+    "areaFrac": 4.3e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     47,
+     374,
+     52,
+     386
+    ],
+    "areaFrac": 2.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     145,
+     487,
+     155,
+     497
+    ],
+    "areaFrac": 5.3e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     122,
+     467,
+     129,
+     480
+    ],
+    "areaFrac": 4.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     102,
+     469,
+     108,
+     482
+    ],
+    "areaFrac": 3.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     132,
+     540,
+     140,
+     551
+    ],
+    "areaFrac": 4.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     192,
+     601,
+     201,
+     613
+    ],
+    "areaFrac": 4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     550,
+     650,
+     568,
+     667
+    ],
+    "areaFrac": 0.000135
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     504,
+     775,
+     518,
+     788
+    ],
+    "areaFrac": 0.00011
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     558,
+     568,
+     570,
+     587
+    ],
+    "areaFrac": 0.00011
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     518,
+     685,
+     531,
+     699
+    ],
+    "areaFrac": 7.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     572,
+     685,
+     580,
+     697
+    ],
+    "areaFrac": 4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     121,
+     570,
+     130,
+     574
+    ],
+    "areaFrac": 3.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     134,
+     564,
+     140,
+     576
+    ],
+    "areaFrac": 3.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     127,
+     485,
+     134,
+     494
+    ],
+    "areaFrac": 3.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     256,
+     27,
+     260,
+     42
+    ],
+    "areaFrac": 5.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     422,
+     147,
+     438,
+     161
+    ],
+    "areaFrac": 9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     201,
+     105,
+     207,
+     112
+    ],
+    "areaFrac": 1.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     260,
+     192,
+     264,
+     203
+    ],
+    "areaFrac": 2.3e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-1112.jpg",
+  "tacoId": 1112,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/32912104407.jpg",
+  "items": [
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     77,
+     170,
+     119,
+     222
+    ],
+    "areaFrac": 0.001564
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     202,
+     469,
+     230,
+     494
+    ],
+    "areaFrac": 0.000391
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     343,
+     159,
+     350,
+     163
+    ],
+    "areaFrac": 1.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     307,
+     228,
+     313,
+     235
+    ],
+    "areaFrac": 1.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     298,
+     210,
+     301,
+     218
+    ],
+    "areaFrac": 1.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     295,
+     238,
+     301,
+     243
+    ],
+    "areaFrac": 1.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     268,
+     207,
+     272,
+     215
+    ],
+    "areaFrac": 2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     243,
+     208,
+     246,
+     218
+    ],
+    "areaFrac": 1.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     249,
+     260,
+     252,
+     268
+    ],
+    "areaFrac": 1.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     207,
+     190,
+     210,
+     197
+    ],
+    "areaFrac": 9e-06
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     269,
+     329,
+     275,
+     333
+    ],
+    "areaFrac": 1.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     281,
+     335,
+     285,
+     346
+    ],
+    "areaFrac": 3.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     265,
+     409,
+     268,
+     417
+    ],
+    "areaFrac": 1.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     221,
+     471,
+     227,
+     474
+    ],
+    "areaFrac": 1.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     197,
+     382,
+     201,
+     387
+    ],
+    "areaFrac": 9e-06
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     278,
+     526,
+     281,
+     533
+    ],
+    "areaFrac": 2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     250,
+     532,
+     256,
+     539
+    ],
+    "areaFrac": 1.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     327,
+     383,
+     332,
+     388
+    ],
+    "areaFrac": 1.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     324,
+     387,
+     331,
+     393
+    ],
+    "areaFrac": 1.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     357,
+     501,
+     359,
+     507
+    ],
+    "areaFrac": 7e-06
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     457,
+     565,
+     462,
+     571
+    ],
+    "areaFrac": 1.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     490,
+     844,
+     498,
+     854
+    ],
+    "areaFrac": 2.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     741,
+     869,
+     754,
+     877
+    ],
+    "areaFrac": 6.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     765,
+     891,
+     775,
+     904
+    ],
+    "areaFrac": 6.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     739,
+     792,
+     748,
+     801
+    ],
+    "areaFrac": 3.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     431,
+     351,
+     437,
+     361
+    ],
+    "areaFrac": 2.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     396,
+     162,
+     406,
+     172
+    ],
+    "areaFrac": 3.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     840,
+     565,
+     856,
+     575
+    ],
+    "areaFrac": 8.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     101,
+     256,
+     105,
+     263
+    ],
+    "areaFrac": 1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     105,
+     45,
+     107,
+     51
+    ],
+    "areaFrac": 1.3e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0630.jpg",
+  "tacoId": 630,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/01/26/kgid0jrAJUOyfL1uuZa0tFYJcsqXaXjhAsJ09R9r.jpeg",
+  "items": [
+   {
+    "label": "Plastic film",
+    "box": [
+     265,
+     8,
+     309,
+     146
+    ],
+    "areaFrac": 0.002302
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     317,
+     54,
+     368,
+     120
+    ],
+    "areaFrac": 0.002573
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     367,
+     100,
+     421,
+     171
+    ],
+    "areaFrac": 0.001514
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     465,
+     8,
+     479,
+     247
+    ],
+    "areaFrac": 0.002046
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     267,
+     232,
+     292,
+     311
+    ],
+    "areaFrac": 0.001118
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     410,
+     357,
+     446,
+     376
+    ],
+    "areaFrac": 0.000422
+   },
+   {
+    "label": "Plastic utensils",
+    "box": [
+     613,
+     209,
+     753,
+     328
+    ],
+    "areaFrac": 0.001509
+   },
+   {
+    "label": "Plastic utensils",
+    "box": [
+     496,
+     846,
+     605,
+     928
+    ],
+    "areaFrac": 0.001894
+   },
+   {
+    "label": "Plastic utensils",
+    "box": [
+     697,
+     510,
+     799,
+     618
+    ],
+    "areaFrac": 0.00069
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     658,
+     832,
+     729,
+     963
+    ],
+    "areaFrac": 0.002422
+   },
+   {
+    "label": "Disposable food container",
+    "box": [
+     476,
+     617,
+     523,
+     663
+    ],
+    "areaFrac": 0.001087
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     463,
+     624,
+     593,
+     846
+    ],
+    "areaFrac": 0.001971
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     357,
+     745,
+     390,
+     779
+    ],
+    "areaFrac": 0.000491
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     386,
+     840,
+     461,
+     947
+    ],
+    "areaFrac": 0.002385
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     451,
+     677,
+     491,
+     712
+    ],
+    "areaFrac": 0.000788
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     571,
+     755,
+     607,
+     781
+    ],
+    "areaFrac": 0.000459
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     969,
+     786,
+     998,
+     793
+    ],
+    "areaFrac": 0.000197
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     972,
+     679,
+     999,
+     755
+    ],
+    "areaFrac": 0.000211
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     938,
+     62,
+     966,
+     128
+    ],
+    "areaFrac": 0.001108
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     389,
+     326,
+     454,
+     512
+    ],
+    "areaFrac": 0.000643
+   },
+   {
+    "label": "Tissues",
+    "box": [
+     100,
+     65,
+     217,
+     217
+    ],
+    "areaFrac": 0.007834
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     300,
+     319,
+     328,
+     368
+    ],
+    "areaFrac": 0.000614
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     631,
+     311,
+     645,
+     341
+    ],
+    "areaFrac": 0.000241
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     618,
+     361,
+     648,
+     379
+    ],
+    "areaFrac": 0.000414
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     753,
+     103,
+     779,
+     133
+    ],
+    "areaFrac": 0.00037
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     835,
+     822,
+     860,
+     844
+    ],
+    "areaFrac": 0.000277
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     619,
+     439,
+     646,
+     467
+    ],
+    "areaFrac": 0.000297
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     415,
+     682,
+     435,
+     697
+    ],
+    "areaFrac": 0.000229
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     400,
+     758,
+     418,
+     796
+    ],
+    "areaFrac": 0.000256
+   }
+  ]
+ },
+ {
+  "image": "taco-1365.jpg",
+  "tacoId": 1365,
+  "scene": "other",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48497546196.jpg",
+  "items": [
+   {
+    "label": "Broken glass",
+    "box": [
+     201,
+     581,
+     253,
+     623
+    ],
+    "areaFrac": 0.001462
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     212,
+     420,
+     222,
+     437
+    ],
+    "areaFrac": 0.000108
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     150,
+     634,
+     162,
+     647
+    ],
+    "areaFrac": 0.000104
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     321,
+     319,
+     338,
+     330
+    ],
+    "areaFrac": 8.7e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     316,
+     371,
+     327,
+     382
+    ],
+    "areaFrac": 5.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     340,
+     473,
+     354,
+     487
+    ],
+    "areaFrac": 0.000144
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     359,
+     506,
+     396,
+     523
+    ],
+    "areaFrac": 0.000406
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     366,
+     484,
+     372,
+     493
+    ],
+    "areaFrac": 2.2e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     250,
+     475,
+     257,
+     494
+    ],
+    "areaFrac": 7.9e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     323,
+     558,
+     330,
+     573
+    ],
+    "areaFrac": 5.7e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     341,
+     562,
+     348,
+     572
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     476,
+     418,
+     489,
+     438
+    ],
+    "areaFrac": 0.00017
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     424,
+     420,
+     437,
+     432
+    ],
+    "areaFrac": 7e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     483,
+     455,
+     501,
+     480
+    ],
+    "areaFrac": 0.000279
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     689,
+     406,
+     789,
+     497
+    ],
+    "areaFrac": 0.005005
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     662,
+     580,
+     751,
+     683
+    ],
+    "areaFrac": 0.004377
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     771,
+     406,
+     790,
+     435
+    ],
+    "areaFrac": 0.000298
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     775,
+     429,
+     792,
+     458
+    ],
+    "areaFrac": 0.00026
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     622,
+     511,
+     631,
+     526
+    ],
+    "areaFrac": 7.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     619,
+     575,
+     633,
+     589
+    ],
+    "areaFrac": 9.9e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     584,
+     324,
+     596,
+     335
+    ],
+    "areaFrac": 5.9e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     921,
+     539,
+     947,
+     562
+    ],
+    "areaFrac": 0.00033
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     429,
+     580,
+     440,
+     585
+    ],
+    "areaFrac": 4.7e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     69,
+     389,
+     82,
+     399
+    ],
+    "areaFrac": 7.8e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     356,
+     500,
+     369,
+     510
+    ],
+    "areaFrac": 5.7e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     312,
+     94,
+     330,
+     121
+    ],
+    "areaFrac": 0.000351
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     559,
+     620,
+     577,
+     631
+    ],
+    "areaFrac": 0.000115
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     192,
+     123,
+     210,
+     139
+    ],
+    "areaFrac": 9.2e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0326.jpg",
+  "tacoId": 326,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/04/12/rGZHAdRXBfAy6jCdwJZ2LPsJwjUIHssH273SFRxx.jpeg",
+  "items": [
+   {
+    "label": "Cigarette",
+    "box": [
+     162,
+     331,
+     226,
+     498
+    ],
+    "areaFrac": 0.004945
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     460,
+     396,
+     547,
+     553
+    ],
+    "areaFrac": 0.010419
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     369,
+     67,
+     407,
+     139
+    ],
+    "areaFrac": 0.001802
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     310,
+     959,
+     315,
+     980
+    ],
+    "areaFrac": 6.2e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     394,
+     899,
+     411,
+     919
+    ],
+    "areaFrac": 0.000102
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     447,
+     903,
+     461,
+     927
+    ],
+    "areaFrac": 0.000199
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     539,
+     957,
+     547,
+     999
+    ],
+    "areaFrac": 0.000163
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     589,
+     974,
+     603,
+     998
+    ],
+    "areaFrac": 0.000131
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     572,
+     911,
+     584,
+     938
+    ],
+    "areaFrac": 0.000198
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     698,
+     883,
+     715,
+     938
+    ],
+    "areaFrac": 0.000374
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     933,
+     850,
+     943,
+     864
+    ],
+    "areaFrac": 7.5e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     882,
+     531,
+     904,
+     570
+    ],
+    "areaFrac": 0.000465
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     770,
+     470,
+     780,
+     474
+    ],
+    "areaFrac": 1.6e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     848,
+     500,
+     857,
+     510
+    ],
+    "areaFrac": 4.4e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     882,
+     310,
+     897,
+     336
+    ],
+    "areaFrac": 0.000126
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     886,
+     337,
+     902,
+     349
+    ],
+    "areaFrac": 5.8e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     222,
+     47,
+     240,
+     70
+    ],
+    "areaFrac": 0.000166
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     234,
+     34,
+     255,
+     55
+    ],
+    "areaFrac": 0.000173
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     482,
+     725,
+     511,
+     763
+    ],
+    "areaFrac": 0.000478
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     602,
+     753,
+     625,
+     773
+    ],
+    "areaFrac": 0.000268
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     579,
+     789,
+     600,
+     817
+    ],
+    "areaFrac": 0.000142
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     584,
+     612,
+     607,
+     638
+    ],
+    "areaFrac": 0.000336
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     622,
+     625,
+     635,
+     648
+    ],
+    "areaFrac": 0.000121
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     556,
+     376,
+     573,
+     390
+    ],
+    "areaFrac": 0.000124
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     445,
+     396,
+     463,
+     433
+    ],
+    "areaFrac": 0.000252
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     160,
+     526,
+     171,
+     565
+    ],
+    "areaFrac": 0.000168
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     439,
+     110,
+     444,
+     126
+    ],
+    "areaFrac": 6.7e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0598.jpg",
+  "tacoId": 598,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/764/C91xwhLziyyte7wRGOSeXFWvZyXqgFjGhtt4Zvr3.jpeg",
+  "items": [
+   {
+    "label": "Broken glass",
+    "box": [
+     593,
+     219,
+     849,
+     582
+    ],
+    "areaFrac": 0.009984
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     555,
+     180,
+     597,
+     236
+    ],
+    "areaFrac": 0.001648
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     597,
+     215,
+     615,
+     253
+    ],
+    "areaFrac": 0.000452
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     690,
+     291,
+     735,
+     347
+    ],
+    "areaFrac": 0.001106
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     709,
+     207,
+     720,
+     250
+    ],
+    "areaFrac": 0.00034
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     699,
+     271,
+     725,
+     299
+    ],
+    "areaFrac": 0.000397
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     908,
+     303,
+     952,
+     360
+    ],
+    "areaFrac": 0.00137
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     890,
+     353,
+     926,
+     383
+    ],
+    "areaFrac": 0.000818
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     895,
+     328,
+     917,
+     352
+    ],
+    "areaFrac": 0.000306
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     660,
+     709,
+     734,
+     771
+    ],
+    "areaFrac": 0.002338
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     664,
+     754,
+     720,
+     780
+    ],
+    "areaFrac": 0.000877
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     624,
+     750,
+     663,
+     779
+    ],
+    "areaFrac": 0.000668
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     644,
+     754,
+     664,
+     766
+    ],
+    "areaFrac": 0.000125
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     625,
+     723,
+     661,
+     753
+    ],
+    "areaFrac": 0.000585
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     612,
+     716,
+     653,
+     749
+    ],
+    "areaFrac": 0.000484
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     567,
+     655,
+     646,
+     722
+    ],
+    "areaFrac": 0.003561
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     646,
+     657,
+     675,
+     717
+    ],
+    "areaFrac": 0.00129
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     670,
+     654,
+     695,
+     681
+    ],
+    "areaFrac": 0.000514
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     673,
+     683,
+     686,
+     707
+    ],
+    "areaFrac": 0.000173
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     607,
+     599,
+     689,
+     656
+    ],
+    "areaFrac": 0.003179
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     554,
+     627,
+     578,
+     652
+    ],
+    "areaFrac": 0.000353
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     582,
+     621,
+     613,
+     640
+    ],
+    "areaFrac": 0.000327
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     572,
+     602,
+     599,
+     619
+    ],
+    "areaFrac": 0.000244
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     565,
+     600,
+     583,
+     621
+    ],
+    "areaFrac": 0.000176
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     654,
+     582,
+     688,
+     602
+    ],
+    "areaFrac": 0.00024
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     378,
+     162,
+     423,
+     231
+    ],
+    "areaFrac": 0.002132
+   }
+  ]
+ },
+ {
+  "image": "taco-0325.jpg",
+  "tacoId": 325,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/23/hP8fbpx37BS7Rq2fbbMhh0rh0dw4ysgAoHH2iY4l.jpeg",
+  "items": [
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     593,
+     404,
+     636,
+     578
+    ],
+    "areaFrac": 0.004243
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     501,
+     496,
+     507,
+     520
+    ],
+    "areaFrac": 9.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     552,
+     559,
+     558,
+     583
+    ],
+    "areaFrac": 8.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     404,
+     820,
+     409,
+     842
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     417,
+     634,
+     426,
+     645
+    ],
+    "areaFrac": 4.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     636,
+     241,
+     642,
+     272
+    ],
+    "areaFrac": 0.000121
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     808,
+     496,
+     819,
+     517
+    ],
+    "areaFrac": 0.000107
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     363,
+     946,
+     370,
+     958
+    ],
+    "areaFrac": 3.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     199,
+     953,
+     203,
+     964
+    ],
+    "areaFrac": 1.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     236,
+     939,
+     240,
+     954
+    ],
+    "areaFrac": 3.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     240,
+     779,
+     244,
+     793
+    ],
+    "areaFrac": 2.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     250,
+     792,
+     254,
+     803
+    ],
+    "areaFrac": 2.3e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     307,
+     407,
+     309,
+     424
+    ],
+    "areaFrac": 3.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     291,
+     435,
+     296,
+     452
+    ],
+    "areaFrac": 4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     287,
+     624,
+     292,
+     641
+    ],
+    "areaFrac": 5.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     274,
+     589,
+     282,
+     600
+    ],
+    "areaFrac": 4.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     284,
+     482,
+     290,
+     487
+    ],
+    "areaFrac": 2.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     335,
+     244,
+     339,
+     259
+    ],
+    "areaFrac": 3.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     444,
+     48,
+     452,
+     62
+    ],
+    "areaFrac": 3.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     467,
+     114,
+     473,
+     126
+    ],
+    "areaFrac": 3.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     639,
+     363,
+     647,
+     381
+    ],
+    "areaFrac": 7.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     713,
+     493,
+     725,
+     513
+    ],
+    "areaFrac": 8.6e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     359,
+     722,
+     364,
+     734
+    ],
+    "areaFrac": 3.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     531,
+     222,
+     539,
+     235
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     422,
+     39,
+     429,
+     45
+    ],
+    "areaFrac": 2.6e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-1314.jpg",
+  "tacoId": 1314,
+  "scene": "other",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48359667181.jpg",
+  "items": [
+   {
+    "label": "Drink can",
+    "box": [
+     450,
+     244,
+     574,
+     290
+    ],
+    "areaFrac": 0.004916
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     432,
+     286,
+     569,
+     333
+    ],
+    "areaFrac": 0.005156
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     437,
+     327,
+     581,
+     375
+    ],
+    "areaFrac": 0.005617
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     472,
+     373,
+     596,
+     422
+    ],
+    "areaFrac": 0.004887
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     451,
+     415,
+     591,
+     464
+    ],
+    "areaFrac": 0.005265
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     438,
+     458,
+     568,
+     502
+    ],
+    "areaFrac": 0.004457
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     430,
+     500,
+     576,
+     543
+    ],
+    "areaFrac": 0.005469
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     455,
+     540,
+     602,
+     587
+    ],
+    "areaFrac": 0.005643
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     432,
+     583,
+     626,
+     626
+    ],
+    "areaFrac": 0.006496
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     489,
+     641,
+     624,
+     703
+    ],
+    "areaFrac": 0.005401
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     591,
+     463,
+     652,
+     577
+    ],
+    "areaFrac": 0.006048
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     593,
+     363,
+     647,
+     463
+    ],
+    "areaFrac": 0.004766
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     586,
+     246,
+     647,
+     360
+    ],
+    "areaFrac": 0.005464
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     580,
+     232,
+     616,
+     260
+    ],
+    "areaFrac": 0.000618
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     545,
+     309,
+     565,
+     324
+    ],
+    "areaFrac": 0.000174
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     569,
+     346,
+     578,
+     358
+    ],
+    "areaFrac": 5.2e-05
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     574,
+     425,
+     583,
+     438
+    ],
+    "areaFrac": 8.9e-05
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     549,
+     473,
+     559,
+     483
+    ],
+    "areaFrac": 6e-05
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     562,
+     517,
+     569,
+     527
+    ],
+    "areaFrac": 4.8e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     330,
+     436,
+     345,
+     461
+    ],
+    "areaFrac": 0.000235
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     330,
+     395,
+     352,
+     433
+    ],
+    "areaFrac": 0.000587
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     333,
+     375,
+     371,
+     399
+    ],
+    "areaFrac": 0.000496
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     374,
+     639,
+     409,
+     662
+    ],
+    "areaFrac": 0.000193
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     895,
+     608,
+     918,
+     615
+    ],
+    "areaFrac": 7.1e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     610,
+     597,
+     625,
+     617
+    ],
+    "areaFrac": 0.000253
+   }
+  ]
+ },
+ {
+  "image": "taco-0327.jpg",
+  "tacoId": 327,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2019/03/31/OmJVEVcLCAfZLmik9u9owVIiBk6K7NcSi9JfRu32.jpeg",
+  "items": [
+   {
+    "label": "Cigarette",
+    "box": [
+     120,
+     334,
+     133,
+     361
+    ],
+    "areaFrac": 0.000134
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     160,
+     319,
+     172,
+     337
+    ],
+    "areaFrac": 8.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     227,
+     388,
+     242,
+     400
+    ],
+    "areaFrac": 0.000133
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     260,
+     390,
+     275,
+     415
+    ],
+    "areaFrac": 0.000122
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     320,
+     501,
+     338,
+     530
+    ],
+    "areaFrac": 0.000207
+   },
+   {
+    "label": "Paper cup",
+    "box": [
+     366,
+     457,
+     418,
+     557
+    ],
+    "areaFrac": 0.003217
+   },
+   {
+    "label": "Paper cup",
+    "box": [
+     364,
+     533,
+     409,
+     566
+    ],
+    "areaFrac": 0.000557
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     431,
+     469,
+     451,
+     480
+    ],
+    "areaFrac": 0.000182
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     584,
+     585,
+     594,
+     631
+    ],
+    "areaFrac": 0.000293
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     632,
+     507,
+     655,
+     578
+    ],
+    "areaFrac": 0.000537
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     701,
+     852,
+     731,
+     893
+    ],
+    "areaFrac": 0.000449
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     430,
+     259,
+     447,
+     281
+    ],
+    "areaFrac": 0.000203
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     383,
+     230,
+     395,
+     260
+    ],
+    "areaFrac": 0.000156
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     547,
+     438,
+     560,
+     480
+    ],
+    "areaFrac": 0.000294
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     483,
+     469,
+     496,
+     513
+    ],
+    "areaFrac": 0.000194
+   },
+   {
+    "label": "Paper cup",
+    "box": [
+     643,
+     513,
+     723,
+     652
+    ],
+    "areaFrac": 0.007582
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     729,
+     660,
+     757,
+     753
+    ],
+    "areaFrac": 0.001197
+   },
+   {
+    "label": "Wrapping paper",
+    "box": [
+     888,
+     922,
+     907,
+     993
+    ],
+    "areaFrac": 0.000981
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     627,
+     605,
+     652,
+     631
+    ],
+    "areaFrac": 0.000436
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     968,
+     663,
+     1000,
+     726
+    ],
+    "areaFrac": 0.000765
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     901,
+     668,
+     926,
+     703
+    ],
+    "areaFrac": 0.000505
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     593,
+     525,
+     608,
+     560
+    ],
+    "areaFrac": 0.000231
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     106,
+     272,
+     110,
+     296
+    ],
+    "areaFrac": 7.2e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     980,
+     614,
+     999,
+     666
+    ],
+    "areaFrac": 0.000795
+   }
+  ]
+ },
+ {
+  "image": "taco-1213.jpg",
+  "tacoId": 1213,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/40889679993.jpg",
+  "items": [
+   {
+    "label": "Single-use carrier bag",
+    "box": [
+     560,
+     700,
+     691,
+     838
+    ],
+    "areaFrac": 0.010689
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     540,
+     772,
+     593,
+     837
+    ],
+    "areaFrac": 0.001685
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     596,
+     216,
+     628,
+     270
+    ],
+    "areaFrac": 0.000391
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     715,
+     263,
+     746,
+     317
+    ],
+    "areaFrac": 0.00078
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     259,
+     0,
+     283,
+     45
+    ],
+    "areaFrac": 0.000706
+   },
+   {
+    "label": "Plastic utensils",
+    "box": [
+     853,
+     239,
+     919,
+     291
+    ],
+    "areaFrac": 0.000611
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     487,
+     251,
+     638,
+     333
+    ],
+    "areaFrac": 0.00838
+   },
+   {
+    "label": "Spread tub",
+    "box": [
+     438,
+     225,
+     474,
+     292
+    ],
+    "areaFrac": 0.00177
+   },
+   {
+    "label": "Tissues",
+    "box": [
+     426,
+     234,
+     439,
+     269
+    ],
+    "areaFrac": 0.000307
+   },
+   {
+    "label": "Tissues",
+    "box": [
+     159,
+     675,
+     177,
+     717
+    ],
+    "areaFrac": 0.000376
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     550,
+     76,
+     571,
+     114
+    ],
+    "areaFrac": 0.00052
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     559,
+     114,
+     575,
+     139
+    ],
+    "areaFrac": 0.000226
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     747,
+     621,
+     777,
+     637
+    ],
+    "areaFrac": 0.000193
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     441,
+     764,
+     469,
+     833
+    ],
+    "areaFrac": 0.001127
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     175,
+     170,
+     187,
+     217
+    ],
+    "areaFrac": 0.000316
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     192,
+     490,
+     207,
+     580
+    ],
+    "areaFrac": 0.000352
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     147,
+     567,
+     151,
+     577
+    ],
+    "areaFrac": 1.9e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     396,
+     89,
+     406,
+     109
+    ],
+    "areaFrac": 8.4e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     825,
+     726,
+     918,
+     744
+    ],
+    "areaFrac": 0.00071
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     775,
+     571,
+     800,
+     594
+    ],
+    "areaFrac": 0.000328
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     772,
+     355,
+     817,
+     419
+    ],
+    "areaFrac": 0.001821
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     519,
+     743,
+     560,
+     795
+    ],
+    "areaFrac": 0.000325
+   },
+   {
+    "label": "Paper cup",
+    "box": [
+     179,
+     20,
+     201,
+     57
+    ],
+    "areaFrac": 0.00057
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     629,
+     270,
+     638,
+     291
+    ],
+    "areaFrac": 0.000172
+   }
+  ]
+ },
+ {
+  "image": "taco-0135.jpg",
+  "tacoId": 135,
+  "scene": "other",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48693802113.jpg",
+  "items": [
+   {
+    "label": "Normal paper",
+    "box": [
+     39,
+     467,
+     52,
+     534
+    ],
+    "areaFrac": 0.000434
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     456,
+     449,
+     479,
+     559
+    ],
+    "areaFrac": 0.00209
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     487,
+     537,
+     498,
+     546
+    ],
+    "areaFrac": 8.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     473,
+     648,
+     482,
+     672
+    ],
+    "areaFrac": 9.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     567,
+     259,
+     580,
+     272
+    ],
+    "areaFrac": 0.000105
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     613,
+     359,
+     624,
+     389
+    ],
+    "areaFrac": 0.000127
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     618,
+     367,
+     626,
+     388
+    ],
+    "areaFrac": 6.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     722,
+     180,
+     730,
+     231
+    ],
+    "areaFrac": 0.000208
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     706,
+     213,
+     720,
+     234
+    ],
+    "areaFrac": 0.000209
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     783,
+     109,
+     802,
+     132
+    ],
+    "areaFrac": 0.000249
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     943,
+     337,
+     959,
+     381
+    ],
+    "areaFrac": 0.000279
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     930,
+     676,
+     945,
+     707
+    ],
+    "areaFrac": 0.000222
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     567,
+     247,
+     577,
+     259
+    ],
+    "areaFrac": 6.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     458,
+     567,
+     468,
+     583
+    ],
+    "areaFrac": 6.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     392,
+     623,
+     398,
+     634
+    ],
+    "areaFrac": 4.1e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     77,
+     632,
+     80,
+     646
+    ],
+    "areaFrac": 2.7e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     940,
+     924,
+     976,
+     965
+    ],
+    "areaFrac": 0.000617
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     784,
+     512,
+     812,
+     546
+    ],
+    "areaFrac": 0.000584
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     719,
+     60,
+     744,
+     103
+    ],
+    "areaFrac": 0.000576
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     738,
+     204,
+     755,
+     268
+    ],
+    "areaFrac": 0.000422
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     762,
+     10,
+     773,
+     35
+    ],
+    "areaFrac": 0.000199
+   }
+  ]
+ },
+ {
+  "image": "taco-0853.jpg",
+  "tacoId": 853,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/47855809301.jpg",
+  "items": [
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     594,
+     326,
+     641,
+     389
+    ],
+    "areaFrac": 0.001468
+   },
+   {
+    "label": "Glass bottle",
+    "box": [
+     683,
+     926,
+     705,
+     971
+    ],
+    "areaFrac": 0.000617
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     706,
+     491,
+     733,
+     539
+    ],
+    "areaFrac": 0.00096
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     592,
+     450,
+     621,
+     474
+    ],
+    "areaFrac": 0.000312
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     507,
+     840,
+     531,
+     860
+    ],
+    "areaFrac": 0.000365
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     505,
+     676,
+     517,
+     684
+    ],
+    "areaFrac": 6.8e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     59,
+     294,
+     72,
+     311
+    ],
+    "areaFrac": 0.00013
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     85,
+     537,
+     94,
+     552
+    ],
+    "areaFrac": 7.4e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     802,
+     466,
+     813,
+     472
+    ],
+    "areaFrac": 3.3e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     761,
+     498,
+     768,
+     506
+    ],
+    "areaFrac": 3.6e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     790,
+     1,
+     812,
+     26
+    ],
+    "areaFrac": 0.0003
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     774,
+     166,
+     839,
+     259
+    ],
+    "areaFrac": 0.003283
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     788,
+     126,
+     843,
+     190
+    ],
+    "areaFrac": 0.000703
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     29,
+     548,
+     63,
+     580
+    ],
+    "areaFrac": 0.000539
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     517,
+     392,
+     522,
+     399
+    ],
+    "areaFrac": 3.8e-05
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     735,
+     40,
+     781,
+     94
+    ],
+    "areaFrac": 0.001229
+   },
+   {
+    "label": "Paper bag",
+    "box": [
+     794,
+     0,
+     852,
+     48
+    ],
+    "areaFrac": 0.001896
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     714,
+     485,
+     798,
+     513
+    ],
+    "areaFrac": 0.000222
+   },
+   {
+    "label": "Shoe",
+    "box": [
+     738,
+     204,
+     829,
+     301
+    ],
+    "areaFrac": 0.003535
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     782,
+     605,
+     800,
+     608
+    ],
+    "areaFrac": 4.8e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-1123.jpg",
+  "tacoId": 1123,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/32912110127.jpg",
+  "items": [
+   {
+    "label": "Drink can",
+    "box": [
+     522,
+     235,
+     732,
+     329
+    ],
+    "areaFrac": 0.01679
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     346,
+     222,
+     560,
+     316
+    ],
+    "areaFrac": 0.015088
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     287,
+     206,
+     560,
+     289
+    ],
+    "areaFrac": 0.006665
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     261,
+     319,
+     413,
+     396
+    ],
+    "areaFrac": 0.007653
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     277,
+     488,
+     424,
+     552
+    ],
+    "areaFrac": 0.007777
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     259,
+     576,
+     400,
+     642
+    ],
+    "areaFrac": 0.00724
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     228,
+     623,
+     361,
+     676
+    ],
+    "areaFrac": 0.004407
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     293,
+     683,
+     438,
+     758
+    ],
+    "areaFrac": 0.008061
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     335,
+     742,
+     417,
+     782
+    ],
+    "areaFrac": 0.001823
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     250,
+     673,
+     381,
+     743
+    ],
+    "areaFrac": 0.003644
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     435,
+     126,
+     545,
+     171
+    ],
+    "areaFrac": 0.001907
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     484,
+     135,
+     838,
+     213
+    ],
+    "areaFrac": 0.011137
+   },
+   {
+    "label": "Single-use carrier bag",
+    "box": [
+     56,
+     659,
+     360,
+     919
+    ],
+    "areaFrac": 0.052356
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     533,
+     258,
+     566,
+     291
+    ],
+    "areaFrac": 0.00063
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     350,
+     255,
+     377,
+     284
+    ],
+    "areaFrac": 0.000412
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     299,
+     227,
+     315,
+     256
+    ],
+    "areaFrac": 0.000287
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     286,
+     510,
+     299,
+     532
+    ],
+    "areaFrac": 0.000135
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     266,
+     609,
+     281,
+     629
+    ],
+    "areaFrac": 0.000159
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     298,
+     724,
+     318,
+     745
+    ],
+    "areaFrac": 0.000253
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     382,
+     747,
+     402,
+     760
+    ],
+    "areaFrac": 0.000193
+   }
+  ]
+ },
+ {
+  "image": "taco-1239.jpg",
+  "tacoId": 1239,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/32912184137.jpg",
+  "items": [
+   {
+    "label": "Garbage bag",
+    "box": [
+     1,
+     70,
+     182,
+     528
+    ],
+    "areaFrac": 0.049606
+   },
+   {
+    "label": "Garbage bag",
+    "box": [
+     64,
+     91,
+     247,
+     393
+    ],
+    "areaFrac": 0.033557
+   },
+   {
+    "label": "Garbage bag",
+    "box": [
+     165,
+     72,
+     611,
+     764
+    ],
+    "areaFrac": 0.188767
+   },
+   {
+    "label": "Garbage bag",
+    "box": [
+     161,
+     0,
+     352,
+     237
+    ],
+    "areaFrac": 0.030983
+   },
+   {
+    "label": "Single-use carrier bag",
+    "box": [
+     481,
+     0,
+     893,
+     242
+    ],
+    "areaFrac": 0.05071
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     312,
+     737,
+     340,
+     789
+    ],
+    "areaFrac": 0.000649
+   },
+   {
+    "label": "Crisp packet",
+    "box": [
+     531,
+     667,
+     598,
+     760
+    ],
+    "areaFrac": 0.003417
+   },
+   {
+    "label": "Single-use carrier bag",
+    "box": [
+     458,
+     667,
+     568,
+     883
+    ],
+    "areaFrac": 0.015804
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     443,
+     2,
+     763,
+     416
+    ],
+    "areaFrac": 0.053855
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     553,
+     890,
+     635,
+     983
+    ],
+    "areaFrac": 0.004048
+   },
+   {
+    "label": "Drink carton",
+    "box": [
+     451,
+     826,
+     507,
+     912
+    ],
+    "areaFrac": 0.002114
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     361,
+     904,
+     397,
+     976
+    ],
+    "areaFrac": 0.001397
+   },
+   {
+    "label": "Drink carton",
+    "box": [
+     578,
+     402,
+     628,
+     500
+    ],
+    "areaFrac": 0.002997
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     626,
+     381,
+     683,
+     514
+    ],
+    "areaFrac": 0.006138
+   },
+   {
+    "label": "Drink carton",
+    "box": [
+     608,
+     348,
+     645,
+     394
+    ],
+    "areaFrac": 0.000764
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     271,
+     750,
+     277,
+     763
+    ],
+    "areaFrac": 5.1e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     491,
+     881,
+     520,
+     895
+    ],
+    "areaFrac": 9.9e-05
+   },
+   {
+    "label": "Plastic straw",
+    "box": [
+     614,
+     397,
+     632,
+     406
+    ],
+    "areaFrac": 5.5e-05
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     554,
+     505,
+     690,
+     564
+    ],
+    "areaFrac": 0.005936
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     674,
+     528,
+     690,
+     555
+    ],
+    "areaFrac": 0.000339
+   }
+  ]
+ },
+ {
+  "image": "taco-1246.jpg",
+  "tacoId": 1246,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/47066864244.jpg",
+  "items": [
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     761,
+     283,
+     863,
+     458
+    ],
+    "areaFrac": 0.007081
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     547,
+     379,
+     618,
+     526
+    ],
+    "areaFrac": 0.00421
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     366,
+     188,
+     400,
+     338
+    ],
+    "areaFrac": 0.003742
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     326,
+     177,
+     359,
+     239
+    ],
+    "areaFrac": 0.001295
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     454,
+     227,
+     525,
+     283
+    ],
+    "areaFrac": 0.00194
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     226,
+     435,
+     251,
+     515
+    ],
+    "areaFrac": 0.001272
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     268,
+     166,
+     313,
+     217
+    ],
+    "areaFrac": 0.00147
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     328,
+     24,
+     364,
+     92
+    ],
+    "areaFrac": 0.001565
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     95,
+     41,
+     141,
+     76
+    ],
+    "areaFrac": 0.001243
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     72,
+     1,
+     93,
+     29
+    ],
+    "areaFrac": 0.000485
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     624,
+     446,
+     651,
+     480
+    ],
+    "areaFrac": 0.000446
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     770,
+     239,
+     806,
+     296
+    ],
+    "areaFrac": 0.000923
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     375,
+     188,
+     381,
+     196
+    ],
+    "areaFrac": 2.9e-05
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     233,
+     435,
+     246,
+     442
+    ],
+    "areaFrac": 8.6e-05
+   },
+   {
+    "label": "Paper cup",
+    "box": [
+     333,
+     105,
+     384,
+     198
+    ],
+    "areaFrac": 0.003032
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     222,
+     0,
+     330,
+     183
+    ],
+    "areaFrac": 0.013943
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     0,
+     0,
+     31,
+     21
+    ],
+    "areaFrac": 0.000441
+   },
+   {
+    "label": "Other carton",
+    "box": [
+     58,
+     55,
+     78,
+     84
+    ],
+    "areaFrac": 0.000349
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     668,
+     223,
+     684,
+     240
+    ],
+    "areaFrac": 0.000168
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     879,
+     310,
+     901,
+     328
+    ],
+    "areaFrac": 0.000152
+   }
+  ]
+ },
+ {
+  "image": "taco-0788.jpg",
+  "tacoId": 788,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/33978418908.jpg",
+  "items": [
+   {
+    "label": "Plastic utensils",
+    "box": [
+     639,
+     473,
+     658,
+     555
+    ],
+    "areaFrac": 0.000635
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     719,
+     585,
+     728,
+     614
+    ],
+    "areaFrac": 8.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     964,
+     504,
+     995,
+     520
+    ],
+    "areaFrac": 0.000207
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     855,
+     671,
+     875,
+     699
+    ],
+    "areaFrac": 0.000174
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     576,
+     414,
+     600,
+     426
+    ],
+    "areaFrac": 0.000227
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     263,
+     444,
+     275,
+     471
+    ],
+    "areaFrac": 0.00017
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     324,
+     759,
+     344,
+     792
+    ],
+    "areaFrac": 0.000183
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     819,
+     874,
+     841,
+     894
+    ],
+    "areaFrac": 0.000161
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     781,
+     855,
+     812,
+     873
+    ],
+    "areaFrac": 0.000284
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     810,
+     884,
+     824,
+     913
+    ],
+    "areaFrac": 0.000273
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     559,
+     856,
+     568,
+     902
+    ],
+    "areaFrac": 0.000293
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     452,
+     761,
+     475,
+     785
+    ],
+    "areaFrac": 0.000167
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     250,
+     725,
+     259,
+     746
+    ],
+    "areaFrac": 0.00013
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     83,
+     824,
+     88,
+     850
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     146,
+     876,
+     154,
+     897
+    ],
+    "areaFrac": 9.3e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     85,
+     757,
+     93,
+     766
+    ],
+    "areaFrac": 6.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     248,
+     959,
+     254,
+     980
+    ],
+    "areaFrac": 9.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     804,
+     216,
+     827,
+     236
+    ],
+    "areaFrac": 0.000212
+   }
+  ]
+ },
+ {
+  "image": "taco-1132.jpg",
+  "tacoId": 1132,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/32912117297.jpg",
+  "items": [
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     169,
+     217,
+     282,
+     353
+    ],
+    "areaFrac": 0.010069
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     938,
+     451,
+     955,
+     475
+    ],
+    "areaFrac": 0.000196
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     621,
+     204,
+     634,
+     211
+    ],
+    "areaFrac": 4.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     610,
+     202,
+     621,
+     222
+    ],
+    "areaFrac": 7.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     647,
+     210,
+     657,
+     217
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     646,
+     202,
+     659,
+     210
+    ],
+    "areaFrac": 6.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     769,
+     2,
+     782,
+     24
+    ],
+    "areaFrac": 4.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     450,
+     56,
+     462,
+     68
+    ],
+    "areaFrac": 7.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     420,
+     59,
+     433,
+     65
+    ],
+    "areaFrac": 5.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     388,
+     47,
+     398,
+     59
+    ],
+    "areaFrac": 7.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     412,
+     60,
+     421,
+     65
+    ],
+    "areaFrac": 3.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     127,
+     435,
+     137,
+     442
+    ],
+    "areaFrac": 4.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     118,
+     455,
+     125,
+     466
+    ],
+    "areaFrac": 3.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     232,
+     479,
+     239,
+     501
+    ],
+    "areaFrac": 6.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     433,
+     750,
+     445,
+     759
+    ],
+    "areaFrac": 6.2e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     811,
+     788,
+     827,
+     810
+    ],
+    "areaFrac": 0.000158
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     531,
+     20,
+     537,
+     39
+    ],
+    "areaFrac": 4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     569,
+     274,
+     581,
+     278
+    ],
+    "areaFrac": 3.2e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0136.jpg",
+  "tacoId": 136,
+  "scene": "other",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48693801613.jpg",
+  "items": [
+   {
+    "label": "Drink can",
+    "box": [
+     483,
+     442,
+     507,
+     544
+    ],
+    "areaFrac": 0.001584
+   },
+   {
+    "label": "Pop tab",
+    "box": [
+     492,
+     447,
+     500,
+     469
+    ],
+    "areaFrac": 8.7e-05
+   },
+   {
+    "label": "Tissues",
+    "box": [
+     419,
+     552,
+     442,
+     605
+    ],
+    "areaFrac": 0.000787
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     467,
+     607,
+     475,
+     642
+    ],
+    "areaFrac": 0.000114
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     482,
+     476,
+     490,
+     501
+    ],
+    "areaFrac": 7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     483,
+     493,
+     490,
+     509
+    ],
+    "areaFrac": 5.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     482,
+     518,
+     485,
+     536
+    ],
+    "areaFrac": 2.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     532,
+     360,
+     541,
+     382
+    ],
+    "areaFrac": 8.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     503,
+     380,
+     514,
+     391
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     508,
+     352,
+     522,
+     389
+    ],
+    "areaFrac": 0.000283
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     506,
+     265,
+     519,
+     303
+    ],
+    "areaFrac": 0.000305
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     548,
+     248,
+     559,
+     263
+    ],
+    "areaFrac": 9.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     544,
+     288,
+     554,
+     309
+    ],
+    "areaFrac": 9.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     607,
+     129,
+     619,
+     150
+    ],
+    "areaFrac": 8.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     637,
+     58,
+     648,
+     72
+    ],
+    "areaFrac": 0.00011
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     561,
+     159,
+     570,
+     190
+    ],
+    "areaFrac": 8.2e-05
+   },
+   {
+    "label": "Plastic film",
+    "box": [
+     556,
+     38,
+     643,
+     183
+    ],
+    "areaFrac": 0.002469
+   }
+  ]
+ },
+ {
+  "image": "taco-0352.jpg",
+  "tacoId": 352,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/10/Npzya8GcUmNd1r9TQpmwVDM5pMpc5vtNExg3Z8tk.jpeg",
+  "items": [
+   {
+    "label": "Other plastic",
+    "box": [
+     226,
+     734,
+     250,
+     753
+    ],
+    "areaFrac": 0.000125
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     122,
+     86,
+     173,
+     108
+    ],
+    "areaFrac": 0.000783
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     435,
+     25,
+     572,
+     34
+    ],
+    "areaFrac": 0.000743
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     879,
+     217,
+     929,
+     246
+    ],
+    "areaFrac": 0.000616
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     905,
+     726,
+     967,
+     748
+    ],
+    "areaFrac": 0.000726
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     689,
+     626,
+     700,
+     632
+    ],
+    "areaFrac": 3.6e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     707,
+     461,
+     719,
+     467
+    ],
+    "areaFrac": 4.1e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     618,
+     418,
+     648,
+     439
+    ],
+    "areaFrac": 0.000321
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     632,
+     343,
+     642,
+     349
+    ],
+    "areaFrac": 2.9e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     926,
+     265,
+     939,
+     274
+    ],
+    "areaFrac": 5.7e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     788,
+     122,
+     839,
+     146
+    ],
+    "areaFrac": 0.000883
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     292,
+     721,
+     301,
+     733
+    ],
+    "areaFrac": 5.5e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     519,
+     373,
+     586,
+     435
+    ],
+    "areaFrac": 0.001031
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     530,
+     94,
+     576,
+     110
+    ],
+    "areaFrac": 0.000592
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     823,
+     163,
+     856,
+     201
+    ],
+    "areaFrac": 0.000732
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     947,
+     222,
+     968,
+     247
+    ],
+    "areaFrac": 0.000332
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     572,
+     694,
+     582,
+     702
+    ],
+    "areaFrac": 3.8e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0637.jpg",
+  "tacoId": 637,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/10/30/2Jj9ssruFI2fnnbND2UOy1PS1x3P2XlL0BpBVyLp.jpeg",
+  "items": [
+   {
+    "label": "Paper cup",
+    "box": [
+     471,
+     367,
+     702,
+     553
+    ],
+    "areaFrac": 0.033567
+   },
+   {
+    "label": "Plastic lid",
+    "box": [
+     398,
+     520,
+     522,
+     676
+    ],
+    "areaFrac": 0.014605
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     856,
+     491,
+     879,
+     538
+    ],
+    "areaFrac": 0.000551
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     837,
+     851,
+     854,
+     860
+    ],
+    "areaFrac": 9.8e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     808,
+     828,
+     816,
+     840
+    ],
+    "areaFrac": 4.5e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     691,
+     848,
+     697,
+     859
+    ],
+    "areaFrac": 3.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     754,
+     728,
+     764,
+     739
+    ],
+    "areaFrac": 4.1e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     736,
+     470,
+     749,
+     482
+    ],
+    "areaFrac": 9.4e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     812,
+     526,
+     824,
+     544
+    ],
+    "areaFrac": 0.000109
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     837,
+     513,
+     845,
+     529
+    ],
+    "areaFrac": 7.3e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     986,
+     746,
+     998,
+     759
+    ],
+    "areaFrac": 8.1e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     608,
+     829,
+     616,
+     841
+    ],
+    "areaFrac": 4.7e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     897,
+     82,
+     908,
+     92
+    ],
+    "areaFrac": 6.4e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     787,
+     878,
+     795,
+     885
+    ],
+    "areaFrac": 2.6e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     774,
+     715,
+     781,
+     725
+    ],
+    "areaFrac": 4.6e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     790,
+     944,
+     798,
+     956
+    ],
+    "areaFrac": 4.2e-05
+   },
+   {
+    "label": "Broken glass",
+    "box": [
+     795,
+     911,
+     801,
+     917
+    ],
+    "areaFrac": 2.7e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0866.jpg",
+  "tacoId": 866,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/40889198273.jpg",
+  "items": [
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     579,
+     98,
+     681,
+     160
+    ],
+    "areaFrac": 0.003014
+   },
+   {
+    "label": "Clear plastic bottle",
+    "box": [
+     530,
+     573,
+     629,
+     625
+    ],
+    "areaFrac": 0.00274
+   },
+   {
+    "label": "Drink can",
+    "box": [
+     563,
+     614,
+     603,
+     699
+    ],
+    "areaFrac": 0.002645
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     620,
+     563,
+     631,
+     574
+    ],
+    "areaFrac": 8.3e-05
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     622,
+     501,
+     634,
+     513
+    ],
+    "areaFrac": 0.000111
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     663,
+     535,
+     677,
+     549
+    ],
+    "areaFrac": 0.000152
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     617,
+     573,
+     630,
+     594
+    ],
+    "areaFrac": 0.000159
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     617,
+     495,
+     628,
+     506
+    ],
+    "areaFrac": 7.6e-05
+   },
+   {
+    "label": "Plastic utensils",
+    "box": [
+     720,
+     92,
+     736,
+     110
+    ],
+    "areaFrac": 0.000139
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     482,
+     777,
+     595,
+     1000
+    ],
+    "areaFrac": 0.015891
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     524,
+     603,
+     543,
+     639
+    ],
+    "areaFrac": 0.000429
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     751,
+     42,
+     770,
+     71
+    ],
+    "areaFrac": 9.8e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     719,
+     1,
+     725,
+     32
+    ],
+    "areaFrac": 6.3e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     710,
+     235,
+     728,
+     246
+    ],
+    "areaFrac": 9.2e-05
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     659,
+     565,
+     671,
+     576
+    ],
+    "areaFrac": 4.1e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     721,
+     358,
+     732,
+     369
+    ],
+    "areaFrac": 5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     692,
+     895,
+     713,
+     901
+    ],
+    "areaFrac": 6.6e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-1047.jpg",
+  "tacoId": 1047,
+  "scene": "other",
+  "license": "CC BY 4.0 (TACO)",
+  "source": "https://img.tacodataset.org/img/46939915655.jpg",
+  "items": [
+   {
+    "label": "Paper cup",
+    "box": [
+     479,
+     471,
+     570,
+     544
+    ],
+    "areaFrac": 0.005129
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     547,
+     388,
+     591,
+     445
+    ],
+    "areaFrac": 0.001264
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     532,
+     401,
+     548,
+     413
+    ],
+    "areaFrac": 8.8e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     512,
+     408,
+     530,
+     424
+    ],
+    "areaFrac": 0.000112
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     513,
+     424,
+     524,
+     449
+    ],
+    "areaFrac": 0.000101
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     483,
+     433,
+     501,
+     440
+    ],
+    "areaFrac": 0.0001
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     504,
+     453,
+     513,
+     466
+    ],
+    "areaFrac": 6.4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     463,
+     449,
+     480,
+     464
+    ],
+    "areaFrac": 0.000112
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     491,
+     461,
+     502,
+     471
+    ],
+    "areaFrac": 4.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     491,
+     457,
+     499,
+     472
+    ],
+    "areaFrac": 5.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     485,
+     451,
+     493,
+     473
+    ],
+    "areaFrac": 9.5e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     479,
+     443,
+     502,
+     449
+    ],
+    "areaFrac": 0.000111
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     550,
+     401,
+     558,
+     416
+    ],
+    "areaFrac": 4.9e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     552,
+     408,
+     561,
+     423
+    ],
+    "areaFrac": 6.3e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     552,
+     433,
+     556,
+     444
+    ],
+    "areaFrac": 3.7e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     602,
+     171,
+     610,
+     177
+    ],
+    "areaFrac": 4e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     61,
+     569,
+     72,
+     575
+    ],
+    "areaFrac": 5.4e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-1323.jpg",
+  "tacoId": 1323,
+  "scene": "other",
+  "license": "CC",
+  "source": "https://img.tacodataset.org/img/48603731832.jpg",
+  "items": [
+   {
+    "label": "Single-use carrier bag",
+    "box": [
+     221,
+     107,
+     571,
+     348
+    ],
+    "areaFrac": 0.049678
+   },
+   {
+    "label": "Glass bottle",
+    "box": [
+     328,
+     164,
+     369,
+     197
+    ],
+    "areaFrac": 0.000874
+   },
+   {
+    "label": "Glass bottle",
+    "box": [
+     278,
+     115,
+     317,
+     148
+    ],
+    "areaFrac": 0.000786
+   },
+   {
+    "label": "Glass bottle",
+    "box": [
+     242,
+     122,
+     297,
+     151
+    ],
+    "areaFrac": 0.000946
+   },
+   {
+    "label": "Other plastic wrapper",
+    "box": [
+     302,
+     141,
+     360,
+     181
+    ],
+    "areaFrac": 0.001224
+   },
+   {
+    "label": "Scrap metal",
+    "box": [
+     400,
+     643,
+     522,
+     698
+    ],
+    "areaFrac": 0.000581
+   },
+   {
+    "label": "Drink carton",
+    "box": [
+     228,
+     668,
+     324,
+     748
+    ],
+    "areaFrac": 0.004322
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     298,
+     623,
+     338,
+     686
+    ],
+    "areaFrac": 0.001419
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     105,
+     808,
+     119,
+     831
+    ],
+    "areaFrac": 0.00021
+   },
+   {
+    "label": "Normal paper",
+    "box": [
+     308,
+     738,
+     333,
+     764
+    ],
+    "areaFrac": 0.000313
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     165,
+     710,
+     175,
+     720
+    ],
+    "areaFrac": 5.8e-05
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     154,
+     737,
+     163,
+     748
+    ],
+    "areaFrac": 6.6e-05
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     126,
+     472,
+     135,
+     481
+    ],
+    "areaFrac": 6e-05
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     293,
+     369,
+     303,
+     381
+    ],
+    "areaFrac": 9.5e-05
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     295,
+     437,
+     307,
+     449
+    ],
+    "areaFrac": 0.0001
+   },
+   {
+    "label": "Metal bottle cap",
+    "box": [
+     304,
+     571,
+     316,
+     582
+    ],
+    "areaFrac": 8.9e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     17,
+     862,
+     25,
+     876
+    ],
+    "areaFrac": 5.1e-05
+   }
+  ]
+ },
+ {
+  "image": "taco-0351.jpg",
+  "tacoId": 351,
+  "scene": "other",
+  "license": "ODBL (c) OpenLitterMap & Contributors",
+  "source": "https://olm-s3.s3.eu-west-1.amazonaws.com/2018/08/10/Rv4FcYHbQpxraogCiM52JFdfgyN4E8NpN9ZPlnDb.jpeg",
+  "items": [
+   {
+    "label": "Cigarette",
+    "box": [
+     9,
+     353,
+     21,
+     373
+    ],
+    "areaFrac": 0.00011
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     27,
+     406,
+     38,
+     412
+    ],
+    "areaFrac": 5.1e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     83,
+     438,
+     102,
+     462
+    ],
+    "areaFrac": 0.000159
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     35,
+     629,
+     52,
+     640
+    ],
+    "areaFrac": 0.000116
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     111,
+     501,
+     119,
+     529
+    ],
+    "areaFrac": 0.000137
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     125,
+     930,
+     142,
+     965
+    ],
+    "areaFrac": 0.000249
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     151,
+     750,
+     160,
+     758
+    ],
+    "areaFrac": 5.6e-05
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     637,
+     317,
+     655,
+     346
+    ],
+    "areaFrac": 0.000211
+   },
+   {
+    "label": "Rope & strings",
+    "box": [
+     492,
+     122,
+     614,
+     492
+    ],
+    "areaFrac": 0.013792
+   },
+   {
+    "label": "Plastic bottle cap",
+    "box": [
+     626,
+     385,
+     647,
+     411
+    ],
+    "areaFrac": 0.00041
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     529,
+     521,
+     541,
+     534
+    ],
+    "areaFrac": 0.000105
+   },
+   {
+    "label": "Other plastic",
+    "box": [
+     623,
+     561,
+     639,
+     582
+    ],
+    "areaFrac": 0.000122
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     606,
+     161,
+     611,
+     179
+    ],
+    "areaFrac": 6.8e-05
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     579,
+     264,
+     604,
+     283
+    ],
+    "areaFrac": 0.000194
+   },
+   {
+    "label": "Unlabeled litter",
+    "box": [
+     378,
+     285,
+     392,
+     305
+    ],
+    "areaFrac": 0.000172
+   },
+   {
+    "label": "Cigarette",
+    "box": [
+     215,
+     252,
+     231,
+     280
+    ],
+    "areaFrac": 0.000159
+   }
+  ]
+ }
+]

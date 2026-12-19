@@ -46,3 +46,7 @@ node_modules/
 
 # model result cache
 .cache/
+
+# TACO benchmark: photos and raw annotations are downloaded, not committed
+eval/benchmark/taco/images/
+eval/benchmark/taco/annotations.json

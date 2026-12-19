@@ -1,0 +1,861 @@
+{
+ "ranAt": "2026-12-19T18:38:29.600Z",
+ "partial": false,
+ "models": "gemini-3.5-flash (14), gemini-3.8-flash (6), gemini-3.5-flash-lite (31), gemini-3.1-flash-lite (1)",
+ "all": {
+  "iou30": {
+   "photos": 40,
+   "labeled": 892,
+   "predicted": 279,
+   "matchedPreds": 245,
+   "bySize": [
+    {
+     "n": 659,
+     "found": 82
+    },
+    {
+     "n": 171,
+     "found": 108
+    },
+    {
+     "n": 62,
+     "found": 55
+    }
+   ],
+   "found": 245
+  },
+  "iou50": {
+   "photos": 40,
+   "labeled": 892,
+   "predicted": 279,
+   "matchedPreds": 235,
+   "bySize": [
+    {
+     "n": 659,
+     "found": 72
+    },
+    {
+     "n": 171,
+     "found": 108
+    },
+    {
+     "n": 62,
+     "found": 55
+    }
+   ],
+   "found": 235
+  }
+ },
+ "trash": {
+  "any": {
+   "photos": 12,
+   "labeled": 144,
+   "predicted": 67,
+   "matchedPreds": 66,
+   "bySize": [
+    {
+     "n": 50,
+     "found": 2
+    },
+    {
+     "n": 54,
+     "found": 31
+    },
+    {
+     "n": 40,
+     "found": 33
+    }
+   ],
+   "found": 66
+  },
+  "bin": {
+   "photos": 12,
+   "labeled": 144,
+   "predicted": 26,
+   "matchedPreds": 26,
+   "bySize": [
+    {
+     "n": 50,
+     "found": 0
+    },
+    {
+     "n": 54,
+     "found": 0
+    },
+    {
+     "n": 40,
+     "found": 26
+    }
+   ],
+   "found": 26
+  }
+ },
+ "photos": [
+  {
+   "image": "taco-0362.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 38,
+   "detected": [
+    "glass bottle",
+    "plastic bag",
+    "snack wrapper",
+    "snack wrapper",
+    "snack wrapper",
+    "plastic bag",
+    "plastic bag",
+    "plastic bag",
+    "snack wrapper",
+    "plastic bag"
+   ]
+  },
+  {
+   "image": "taco-1353.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 22,
+   "detected": [
+    "black trash bag",
+    "green glass bottle",
+    "paper scrap",
+    "paper scrap"
+   ]
+  },
+  {
+   "image": "taco-0455.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.8-flash",
+   "labeled": 20,
+   "detected": [
+    "beer box",
+    "beer can",
+    "crushed beer can",
+    "crushed beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can"
+   ]
+  },
+  {
+   "image": "taco-0099.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 13,
+   "detected": [
+    "cod fillets box",
+    "small drink carton",
+    "crushed beverage can",
+    "tin food can",
+    "cardboard tube",
+    "canned food tin",
+    "cereal box cardboard packaging",
+    "green glass olive oil bottle",
+    "crumpled aluminum foil",
+    "crushed aluminum foil tray",
+    "plastic bag"
+   ]
+  },
+  {
+   "image": "taco-1453.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 12,
+   "detected": [
+    "juice carton",
+    "crumpled paper tissue",
+    "plastic wrapper fragment"
+   ]
+  },
+  {
+   "image": "taco-0098.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 10,
+   "detected": [
+    "cereal pouch",
+    "tin can",
+    "black plastic food tray",
+    "open tin can",
+    "cardboard food sleeve",
+    "milk alternative carton",
+    "clear plastic bag"
+   ]
+  },
+  {
+   "image": "taco-1215.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.8-flash",
+   "labeled": 9,
+   "detected": [
+    "pizza box",
+    "tied plastic bag",
+    "plastic shopping bag",
+    "juice pouch"
+   ]
+  },
+  {
+   "image": "taco-0689.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.8-flash",
+   "labeled": 7,
+   "detected": [
+    "crisp packet",
+    "sandwich packaging",
+    "cookie packaging",
+    "printed paper document",
+    "plastic bin liner"
+   ]
+  },
+  {
+   "image": "taco-0409.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 4,
+   "detected": [
+    "crushed plastic cup",
+    "plastic straw"
+   ]
+  },
+  {
+   "image": "taco-0209.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.8-flash",
+   "labeled": 3,
+   "detected": [
+    "styrofoam packaging block"
+   ]
+  },
+  {
+   "image": "taco-0212.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 3,
+   "detected": [
+    "cardboard box",
+    "cardboard box"
+   ]
+  },
+  {
+   "image": "taco-0454.jpg",
+   "scene": "trash",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 3,
+   "detected": [
+    "piece of styrofoam",
+    "piece of styrofoam"
+   ]
+  },
+  {
+   "image": "taco-1107.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.8-flash",
+   "labeled": 90,
+   "detected": [
+    "styrofoam food container",
+    "plastic piece",
+    "plastic wrapper",
+    "paper wrapper",
+    "takeaway food tray",
+    "plastic bottle",
+    "plastic wrapper",
+    "snack wrapper",
+    "wrapper",
+    "snack wrapper",
+    "plastic bottle",
+    "food tray",
+    "paper piece",
+    "crushed plastic bottle",
+    "crushed can",
+    "plastic bottle"
+   ]
+  },
+  {
+   "image": "taco-1321.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 54,
+   "detected": [
+    "broken glass bottle neck",
+    "broken glass bottle piece",
+    "broken glass shard",
+    "broken glass shard",
+    "broken glass shard",
+    "broken glass shard",
+    "broken glass shard"
+   ]
+  },
+  {
+   "image": "taco-0363.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 37,
+   "detected": [
+    "paper scrap",
+    "plastic wrapper fragment",
+    "plastic film sheet",
+    "blue plastic bag piece",
+    "plastic film trash",
+    "paper wrapper piece"
+   ]
+  },
+  {
+   "image": "taco-0426.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.8-flash",
+   "labeled": 37,
+   "detected": [
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "coconut shell",
+    "plastic straw",
+    "plastic straw",
+    "plastic straw",
+    "plastic straw",
+    "plastic straw",
+    "plastic straw",
+    "plastic straw",
+    "plastic film",
+    "plastic straw"
+   ]
+  },
+  {
+   "image": "taco-0727.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 37,
+   "detected": [
+    "crushed paper packaging",
+    "plastic film fragment",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-1112.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 30,
+   "detected": [
+    "PET water bottle",
+    "plastic wrapper",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-0630.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 29,
+   "detected": [
+    "bottle cap",
+    "plastic straw",
+    "disposable spoon",
+    "straw piece",
+    "plastic film fragment"
+   ]
+  },
+  {
+   "image": "taco-1365.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 28,
+   "detected": [
+    "broken brown glass piece",
+    "paper scrap",
+    "broken glass shards",
+    "broken brown glass piece"
+   ]
+  },
+  {
+   "image": "taco-0326.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 27,
+   "detected": [
+    "metal bottle cap",
+    "cigarette butt",
+    "paper piece"
+   ]
+  },
+  {
+   "image": "taco-0598.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash",
+   "labeled": 26,
+   "detected": [
+    "plastic fragment",
+    "broken glass bottle piece",
+    "broken glass bottle piece with label",
+    "broken glass bottle piece"
+   ]
+  },
+  {
+   "image": "taco-0325.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 25,
+   "detected": [
+    "PET water bottle",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-1314.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.1-flash-lite",
+   "labeled": 25,
+   "detected": [
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "PET bottle",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can"
+   ]
+  },
+  {
+   "image": "taco-0327.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 24,
+   "detected": [
+    "paper cup",
+    "crumpled wrapper",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-1213.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 24,
+   "detected": [
+    "plastic lid",
+    "plastic lid",
+    "plastic bottle",
+    "plastic bag",
+    "plastic wrap"
+   ]
+  },
+  {
+   "image": "taco-0135.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 21,
+   "detected": [
+    "paper wrapper",
+    "plastic wrapper",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "plastic piece",
+    "paper piece"
+   ]
+  },
+  {
+   "image": "taco-0853.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 20,
+   "detected": [
+    "plastic water bottle",
+    "plastic bottle",
+    "tennis ball",
+    "can",
+    "paper wrapper"
+   ]
+  },
+  {
+   "image": "taco-1123.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 20,
+   "detected": [
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beer can",
+    "beverage can",
+    "plastic bag",
+    "PET water bottle",
+    "beverage can"
+   ]
+  },
+  {
+   "image": "taco-1239.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 20,
+   "detected": [
+    "trash bag",
+    "trash bag",
+    "trash bag",
+    "trash bag",
+    "trash bag",
+    "plastic bag",
+    "plastic bag",
+    "medical glove box",
+    "medication box",
+    "PET water bottle",
+    "medication box",
+    "snack wrapper",
+    "paper box",
+    "plastic piece",
+    "plastic wrapper"
+   ]
+  },
+  {
+   "image": "taco-1246.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 20,
+   "detected": [
+    "PET water bottle",
+    "plastic wrapper",
+    "PET water bottle",
+    "plastic bag",
+    "PET water bottle",
+    "PET bottle",
+    "paper cup",
+    "plastic bottle",
+    "PET water bottle",
+    "PET water bottle",
+    "PET bottle",
+    "Aloe Vera drink bottle",
+    "Aloe Vera drink bottle"
+   ]
+  },
+  {
+   "image": "taco-0788.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 18,
+   "detected": [
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "plastic straw",
+    "cigarette butt",
+    "plastic spoon",
+    "cigarette butt",
+    "cigarette butt",
+    "paper scrap",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-1132.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 18,
+   "detected": [
+    "PET water bottle",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-0136.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 17,
+   "detected": [
+    "crushed beverage can"
+   ]
+  },
+  {
+   "image": "taco-0352.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 17,
+   "detected": [
+    "plastic fragment",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-0637.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 17,
+   "detected": [
+    "paper cup",
+    "plastic lid"
+   ]
+  },
+  {
+   "image": "taco-0866.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 17,
+   "detected": [
+    "PET water bottle",
+    "plastic bottle",
+    "aluminum can",
+    "snack wrapper",
+    "litter"
+   ]
+  },
+  {
+   "image": "taco-1047.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 17,
+   "detected": [
+    "disposable paper cup",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-1323.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 17,
+   "detected": [
+    "plastic bag",
+    "metal wire",
+    "juice carton"
+   ]
+  },
+  {
+   "image": "taco-0351.jpg",
+   "scene": "other",
+   "context": "any",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 16,
+   "detected": [
+    "plastic mesh netting",
+    "bottle cap",
+    "cigarette butt"
+   ]
+  },
+  {
+   "image": "taco-0362.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 38,
+   "detected": []
+  },
+  {
+   "image": "taco-1353.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 22,
+   "detected": []
+  },
+  {
+   "image": "taco-0455.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 20,
+   "detected": []
+  },
+  {
+   "image": "taco-0099.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 13,
+   "detected": [
+    "milk carton",
+    "frozen fish fillets box",
+    "metal can",
+    "beverage can",
+    "cardboard core",
+    "soup can with pull tab",
+    "cereal box",
+    "olive oil glass bottle",
+    "plastic bag of nuts",
+    "crumpled foil wrapper",
+    "crumpled foil packaging"
+   ]
+  },
+  {
+   "image": "taco-1453.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 12,
+   "detected": []
+  },
+  {
+   "image": "taco-0098.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 10,
+   "detected": [
+    "black plastic food tray",
+    "cardboard food packaging",
+    "plastic bag",
+    "metal soup can",
+    "Tesco Free From box",
+    "Heinz baked beans can",
+    "Kellogg's Crunchy Nut granola pouch"
+   ]
+  },
+  {
+   "image": "taco-1215.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 9,
+   "detected": [
+    "cardboard box",
+    "plastic bag",
+    "plastic bag"
+   ]
+  },
+  {
+   "image": "taco-0689.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 7,
+   "detected": [
+    "Walkers crisps packet",
+    "Freee chocolate chip cookies wrapper",
+    "Sandwich packaging",
+    "R&D Systems paper document"
+   ]
+  },
+  {
+   "image": "taco-0409.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 4,
+   "detected": []
+  },
+  {
+   "image": "taco-0209.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 3,
+   "detected": []
+  },
+  {
+   "image": "taco-0212.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 3,
+   "detected": [
+    "cardboard box"
+   ]
+  },
+  {
+   "image": "taco-0454.jpg",
+   "scene": "trash",
+   "context": "bin",
+   "model": "gemini-3.5-flash-lite",
+   "labeled": 3,
+   "detected": []
+  }
+ ]
+}
